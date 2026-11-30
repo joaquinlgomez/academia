@@ -444,18 +444,18 @@ window.HISTORIAL_PARTIDOS = [
       "7ma Masculina"
     ],
     "ganador": {
-      "nombre": "Carmona / Banegas",
-      "categoriaActual": "8va Masculina",
-      "zonaActual": "Zona A",
+      "nombre": "Veliz / Mansilla",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona H",
       "puntos": 200,
       "sets": 2,
       "games": 17,
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Veliz / Mansilla",
-      "categoriaActual": "7ma Masculina",
-      "zonaActual": "Zona H",
+      "nombre": "Carmona / Banegas",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona A",
       "puntos": 100,
       "sets": 1,
       "games": 15,
@@ -465,7 +465,7 @@ window.HISTORIAL_PARTIDOS = [
     "gamesMarcador": "17-15",
     "parciales": "4-6 / 7-6 / 6-3",
     "etiqueta": "Ascenso / Inter-categoría",
-    "nota": "Jugado en 8va Masculina Zona A; Veliz / Mansilla ascendieron a 7ma Masculina Zona H.",
+    "nota": "Jugado en 8va Masculina Zona A; Veliz / Mansilla vencieron y ascendieron a 7ma Masculina Zona H.",
     "computado": true,
     "cronica": ""
   },
@@ -567,11 +567,11 @@ window.HISTORIAL_PARTIDOS = [
       "games": 0,
       "enTabla": true
     },
-    "setsMarcador": "vs.",
+    "setsMarcador": "Ganó",
     "gamesMarcador": "Sin games",
-    "parciales": "Partido pendiente",
-    "etiqueta": "Pendiente",
-    "nota": "Partido pendiente de Fecha 1 sin resultado informado.",
+    "parciales": "Sin parciales informados",
+    "etiqueta": "Parciales a confirmar",
+    "nota": "Victoria confirmada de Ciappino / Ruiz en Fecha 1 (viernes 06/11) sin detalle de sets; omitido en tabla hasta contar con parciales.",
     "computado": false,
     "cronica": ""
   },
@@ -620,7 +620,7 @@ window.HISTORIAL_PARTIDOS = [
       "8va Masculina"
     ],
     "ganador": {
-      "nombre": "Galvan / Terrera",
+      "nombre": "Lopez / Diaz",
       "categoriaActual": "8va Masculina",
       "zonaActual": "Zona G",
       "puntos": 200,
@@ -629,7 +629,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Lopez / Diaz",
+      "nombre": "Galvan / Terrera",
       "categoriaActual": "8va Masculina",
       "zonaActual": "Zona G",
       "puntos": 100,
@@ -669,12 +669,12 @@ window.HISTORIAL_PARTIDOS = [
       "zonaActual": "Zona C",
       "puntos": 40,
       "sets": 0,
-      "games": 4,
+      "games": 2,
       "enTabla": true
     },
     "setsMarcador": "2-0",
-    "gamesMarcador": "12-4",
-    "parciales": "6-3 / 6-1",
+    "gamesMarcador": "12-2",
+    "parciales": "6-1 / 6-1",
     "etiqueta": null,
     "nota": "",
     "computado": true,
@@ -690,28 +690,28 @@ window.HISTORIAL_PARTIDOS = [
       "8va Masculina"
     ],
     "ganador": {
-      "nombre": "Guzman / Villalba",
-      "categoriaActual": "8va Masculina",
-      "zonaActual": "Zona D",
-      "puntos": 300,
-      "sets": 2,
-      "games": 12,
-      "enTabla": true
-    },
-    "perdedor": {
       "nombre": "Bolañez / Medina",
       "categoriaActual": "BAJA",
       "zonaActual": "",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": false
+    },
+    "perdedor": {
+      "nombre": "Guzman / Villalba",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona D",
       "puntos": 40,
       "sets": 0,
       "games": 4,
-      "enTabla": false
+      "enTabla": true
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "12-4",
     "parciales": "6-2 / 6-2",
     "etiqueta": "Rival dado de baja",
-    "nota": "Bolañez / Medina causaron baja luego de la Fecha 1; Guzman / Villalba conservan sus 300 pts.",
+    "nota": "Bolañez / Medina vencieron en la Fecha 1 y causaron baja posteriormente; Guzman / Villalba computan los 40 pts de la derrota en Zona D.",
     "computado": true,
     "cronica": ""
   },
@@ -761,18 +761,18 @@ window.HISTORIAL_PARTIDOS = [
       "7ma Masculina"
     ],
     "ganador": {
-      "nombre": "Miranda / Alfaro",
-      "categoriaActual": "8va Masculina",
-      "zonaActual": "Zona C",
+      "nombre": "Ruiz / Rojas",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona F",
       "puntos": 300,
       "sets": 2,
       "games": 12,
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Ruiz / Rojas",
-      "categoriaActual": "7ma Masculina",
-      "zonaActual": "Zona F",
+      "nombre": "Miranda / Alfaro",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona C",
       "puntos": 40,
       "sets": 0,
       "games": 4,
@@ -782,7 +782,7 @@ window.HISTORIAL_PARTIDOS = [
     "gamesMarcador": "12-4",
     "parciales": "6-3 / 6-1",
     "etiqueta": "Ascenso / Inter-categoría",
-    "nota": "Jugado en 8va Masculina Zona D; Miranda / Alfaro pasaron a 8va Zona C y Ruiz / Rojas a 7ma Zona F.",
+    "nota": "Jugado en 8va Masculina Zona D; Ruiz / Rojas vencieron y ascendieron a 7ma Zona F, mientras que Miranda / Alfaro pasaron a 8va Zona C.",
     "computado": true,
     "cronica": ""
   },
@@ -904,18 +904,18 @@ window.HISTORIAL_PARTIDOS = [
       "7ma Masculina"
     ],
     "ganador": {
-      "nombre": "Montenegro T. / Elias",
-      "categoriaActual": "8va Masculina",
-      "zonaActual": "Zona F",
+      "nombre": "Coria / Benac",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona H",
       "puntos": 300,
       "sets": 2,
       "games": 13,
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Coria / Benac",
-      "categoriaActual": "7ma Masculina",
-      "zonaActual": "Zona H",
+      "nombre": "Montenegro T. / Elias",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona F",
       "puntos": 40,
       "sets": 0,
       "games": 9,
@@ -925,7 +925,7 @@ window.HISTORIAL_PARTIDOS = [
     "gamesMarcador": "13-9",
     "parciales": "7-5 / 6-4",
     "etiqueta": "Ascenso / Inter-categoría",
-    "nota": "Jugado en 8va Masculina Zona F; Coria / Benac pasaron a competir en 7ma Masculina Zona H.",
+    "nota": "Jugado en 8va Masculina Zona F; Coria / Benac vencieron y pasaron a competir en 7ma Masculina Zona H.",
     "computado": true,
     "cronica": ""
   },
@@ -1080,7 +1080,7 @@ window.HISTORIAL_PARTIDOS = [
       "7ma Masculina"
     ],
     "ganador": {
-      "nombre": "Suarez / Escalada",
+      "nombre": "Eberle / De Matteis",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona B",
       "puntos": 200,
@@ -1089,7 +1089,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Eberle / De Matteis",
+      "nombre": "Suarez / Escalada",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona B",
       "puntos": 100,
@@ -1115,7 +1115,7 @@ window.HISTORIAL_PARTIDOS = [
       "7ma Masculina"
     ],
     "ganador": {
-      "nombre": "Barrionuevo / Peralta",
+      "nombre": "Cura / Lopez",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona B",
       "puntos": 300,
@@ -1124,7 +1124,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Cura / Lopez",
+      "nombre": "Barrionuevo / Peralta",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona B",
       "puntos": 40,
@@ -1150,7 +1150,7 @@ window.HISTORIAL_PARTIDOS = [
       "7ma Masculina"
     ],
     "ganador": {
-      "nombre": "Abelleira / Pacheco",
+      "nombre": "Chamorro / Rios",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona C",
       "puntos": 300,
@@ -1159,7 +1159,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Chamorro / Rios",
+      "nombre": "Abelleira / Pacheco",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona C",
       "puntos": 40,
@@ -1325,7 +1325,7 @@ window.HISTORIAL_PARTIDOS = [
       "7ma Masculina"
     ],
     "ganador": {
-      "nombre": "Paoleti / Ruiz",
+      "nombre": "Gonzalez / Zanni",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona E",
       "puntos": 300,
@@ -1334,7 +1334,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Gonzalez / Zanni",
+      "nombre": "Paoleti / Ruiz",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona E",
       "puntos": 40,
@@ -1360,7 +1360,7 @@ window.HISTORIAL_PARTIDOS = [
       "7ma Masculina"
     ],
     "ganador": {
-      "nombre": "Bolañez / Cia",
+      "nombre": "Arias / Leguizamon",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona E",
       "puntos": 300,
@@ -1369,7 +1369,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Arias / Leguizamon",
+      "nombre": "Bolañez / Cia",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona E",
       "puntos": 40,
@@ -1381,7 +1381,7 @@ window.HISTORIAL_PARTIDOS = [
     "gamesMarcador": "13-10",
     "parciales": "6-4 / 7-6",
     "etiqueta": null,
-    "nota": "",
+    "nota": "Bolañez / Cia figuraron inicialmente en planilla como Bolañez / Navarrete.",
     "computado": true,
     "cronica": ""
   },
@@ -1500,7 +1500,7 @@ window.HISTORIAL_PARTIDOS = [
       "6ta Masculina"
     ],
     "ganador": {
-      "nombre": "Rovarini / Lludgar",
+      "nombre": "Stochetti / Ruiz",
       "categoriaActual": "6ta Masculina",
       "zonaActual": "Zona A",
       "puntos": 200,
@@ -1509,7 +1509,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Stochetti / Ruiz",
+      "nombre": "Rovarini / Lludgar",
       "categoriaActual": "6ta Masculina",
       "zonaActual": "Zona A",
       "puntos": 100,
@@ -1535,7 +1535,7 @@ window.HISTORIAL_PARTIDOS = [
       "6ta Masculina"
     ],
     "ganador": {
-      "nombre": "Arias / Santucho",
+      "nombre": "Salvi / Burgos",
       "categoriaActual": "6ta Masculina",
       "zonaActual": "Zona B",
       "puntos": 200,
@@ -1544,7 +1544,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Salvi / Burgos",
+      "nombre": "Arias / Santucho",
       "categoriaActual": "6ta Masculina",
       "zonaActual": "Zona B",
       "puntos": 100,
@@ -1605,7 +1605,7 @@ window.HISTORIAL_PARTIDOS = [
       "6ta Masculina"
     ],
     "ganador": {
-      "nombre": "Faes / Maguna",
+      "nombre": "Ibañez / Langhi",
       "categoriaActual": "6ta Masculina",
       "zonaActual": "Zona C",
       "puntos": 200,
@@ -1614,7 +1614,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Ibañez / Langhi",
+      "nombre": "Faes / Maguna",
       "categoriaActual": "6ta Masculina",
       "zonaActual": "Zona C",
       "puntos": 100,
@@ -1675,7 +1675,7 @@ window.HISTORIAL_PARTIDOS = [
       "6ta Masculina"
     ],
     "ganador": {
-      "nombre": "Lozano / Cia",
+      "nombre": "Sayago / Coria",
       "categoriaActual": "6ta Masculina",
       "zonaActual": "Zona D",
       "puntos": 200,
@@ -1684,7 +1684,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Sayago / Coria",
+      "nombre": "Lozano / Cia",
       "categoriaActual": "6ta Masculina",
       "zonaActual": "Zona D",
       "puntos": 100,
@@ -1815,7 +1815,7 @@ window.HISTORIAL_PARTIDOS = [
       "6ta Masculina"
     ],
     "ganador": {
-      "nombre": "Raineri / Olivera",
+      "nombre": "Ramirez / Mancuello",
       "categoriaActual": "6ta Masculina",
       "zonaActual": "Zona F",
       "puntos": 300,
@@ -1824,7 +1824,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Ramirez / Mancuello",
+      "nombre": "Raineri / Olivera",
       "categoriaActual": "6ta Masculina",
       "zonaActual": "Zona F",
       "puntos": 40,
@@ -1990,7 +1990,7 @@ window.HISTORIAL_PARTIDOS = [
       "5ta Masculina"
     ],
     "ganador": {
-      "nombre": "Alderete / Viotti",
+      "nombre": "Bravo / Zambolin",
       "categoriaActual": "5ta Masculina",
       "zonaActual": "Zona D",
       "puntos": 300,
@@ -1999,7 +1999,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Bravo / Zambolin",
+      "nombre": "Alderete / Viotti",
       "categoriaActual": "5ta Masculina",
       "zonaActual": "Zona D",
       "puntos": 40,
@@ -2235,28 +2235,28 @@ window.HISTORIAL_PARTIDOS = [
       "Iniciadas Femenino"
     ],
     "ganador": {
-      "nombre": "Abate / Trejo (ascendidas a 8va)",
-      "categoriaActual": "ASCENDIDA",
-      "zonaActual": "",
-      "puntos": 300,
-      "sets": 2,
-      "games": 12,
-      "enTabla": false
-    },
-    "perdedor": {
       "nombre": "Ganem / Moreno",
       "categoriaActual": "Iniciadas Femenino",
       "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Abate / Trejo (ascendidas a 8va)",
+      "categoriaActual": "ASCENDIDA",
+      "zonaActual": "",
       "puntos": 40,
       "sets": 0,
       "games": 0,
-      "enTabla": true
+      "enTabla": false
     },
     "setsMarcador": "2-0",
     "gamesMarcador": "12-0",
     "parciales": "6-0 / 6-0",
     "etiqueta": "Ascenso de rival",
-    "nota": "Abate / Trejo pasaron a competir en 8va Femenina Zona C (donde disputaron Fecha 1 y Fecha 2); Ganem / Moreno suman los 40 pts en Iniciadas Zona A.",
+    "nota": "Ganem / Moreno vencieron 6-0 / 6-0 en Iniciadas Zona A; Abate / Trejo pasaron a competir en 8va Femenina Zona C.",
     "computado": true,
     "cronica": ""
   },
@@ -2589,18 +2589,18 @@ window.HISTORIAL_PARTIDOS = [
       "7ma Femenina"
     ],
     "ganador": {
-      "nombre": "Martinez / Romero",
-      "categoriaActual": "8va Femenina",
-      "zonaActual": "Zona B",
+      "nombre": "Bertinat / Arias",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona E",
       "puntos": 200,
       "sets": 2,
       "games": 14,
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Bertinat / Arias",
-      "categoriaActual": "7ma Femenina",
-      "zonaActual": "Zona E",
+      "nombre": "Martinez / Romero",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona B",
       "puntos": 100,
       "sets": 1,
       "games": 7,
@@ -2610,7 +2610,7 @@ window.HISTORIAL_PARTIDOS = [
     "gamesMarcador": "14-7",
     "parciales": "2-6 / 6-1 / 6-0",
     "etiqueta": "Ascenso / Inter-categoría",
-    "nota": "Jugado en 8va Femenina Zona B; Bertinat / Arias ascendieron a 7ma Femenina Zona E.",
+    "nota": "Jugado en 8va Femenina Zona B; Bertinat / Arias vencieron y ascendieron a 7ma Femenina Zona E.",
     "computado": true,
     "cronica": ""
   },
@@ -2624,7 +2624,7 @@ window.HISTORIAL_PARTIDOS = [
       "8va Femenina"
     ],
     "ganador": {
-      "nombre": "Suarez / Gonzales",
+      "nombre": "Abate / Trejo",
       "categoriaActual": "8va Femenina",
       "zonaActual": "Zona C",
       "puntos": 200,
@@ -2633,7 +2633,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Abate / Trejo",
+      "nombre": "Suarez / Gonzales",
       "categoriaActual": "8va Femenina",
       "zonaActual": "Zona C",
       "puntos": 100,
@@ -2813,12 +2813,12 @@ window.HISTORIAL_PARTIDOS = [
       "zonaActual": "Zona A",
       "puntos": 40,
       "sets": 0,
-      "games": 6,
+      "games": 8,
       "enTabla": true
     },
     "setsMarcador": "2-0",
-    "gamesMarcador": "13-6",
-    "parciales": "6-1 / 7-5",
+    "gamesMarcador": "13-8",
+    "parciales": "6-3 / 7-5",
     "etiqueta": null,
     "nota": "",
     "computado": true,
@@ -3065,7 +3065,7 @@ window.HISTORIAL_PARTIDOS = [
     "gamesMarcador": "12-5",
     "parciales": "6-4 / 6-1",
     "etiqueta": null,
-    "nota": "",
+    "nota": "Registrado en planilla como Argañaraz / Herrera; corresponde a la dupla oficial Argañaraz / Jimenez en Suma 11 Zona A.",
     "computado": true,
     "cronica": ""
   },
@@ -3114,7 +3114,7 @@ window.HISTORIAL_PARTIDOS = [
       "Suma 11 Femenina"
     ],
     "ganador": {
-      "nombre": "Cejas / Cisneros",
+      "nombre": "Palavecino / Tula",
       "categoriaActual": "Suma 11 Femenina",
       "zonaActual": "Zona B",
       "puntos": 200,
@@ -3123,7 +3123,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Palavecino / Tula",
+      "nombre": "Cejas / Cisneros",
       "categoriaActual": "Suma 11 Femenina",
       "zonaActual": "Zona B",
       "puntos": 100,
@@ -3219,7 +3219,7 @@ window.HISTORIAL_PARTIDOS = [
       "Suma 11 Femenina"
     ],
     "ganador": {
-      "nombre": "Lorenzo / Leguizamon",
+      "nombre": "Mansilla / Lorenzo",
       "categoriaActual": "Suma 11 Femenina",
       "zonaActual": "Zona D",
       "puntos": 200,
@@ -3228,7 +3228,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Mansilla / Lorenzo",
+      "nombre": "Lorenzo / Leguizamon",
       "categoriaActual": "Suma 11 Femenina",
       "zonaActual": "Zona D",
       "puntos": 100,
@@ -3535,18 +3535,18 @@ window.HISTORIAL_PARTIDOS = [
       "Iniciados Masculino"
     ],
     "ganador": {
-      "nombre": "Alderete / Reuter",
-      "categoriaActual": "Iniciados Masculino",
-      "zonaActual": "Zona C",
+      "nombre": "Salvatierra / Masferrer",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona E",
       "puntos": 300,
       "sets": 2,
       "games": 12,
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Salvatierra / Masferrer",
-      "categoriaActual": "8va Masculina",
-      "zonaActual": "Zona E",
+      "nombre": "Alderete / Reuter",
+      "categoriaActual": "Iniciados Masculino",
+      "zonaActual": "Zona C",
       "puntos": 40,
       "sets": 0,
       "games": 0,
@@ -3556,7 +3556,7 @@ window.HISTORIAL_PARTIDOS = [
     "gamesMarcador": "12-0",
     "parciales": "6-0 / 6-0",
     "etiqueta": "Cruce inter-categoría",
-    "nota": "Alderete / Reuter fueron reubicados en Iniciados Masculino Zona C.",
+    "nota": "Jugado en 8va Masculina Zona E; Salvatierra / Masferrer vencieron 6-0 / 6-0 y Alderete / Reuter fueron reubicados en Iniciados Masculino Zona C.",
     "computado": true,
     "cronica": ""
   },
