@@ -92,8 +92,8 @@
       <p>Cuadros eliminatorios de Copa de Oro y Plata · Liga de Royal 2026</p>
       <div class="hero-stats" id="heroStats">
         <span class="hero-stat"><strong>10</strong> categorías</span>
-        <span class="hero-stat"><strong>Copa de Oro + Plata</strong> fase final</span>
-        <span class="hero-stat"><strong>13–14 y 18–19 Dic</strong> definición oficial</span>
+        <span class="hero-stat"><strong>229</strong> partidos programados</span>
+        <span class="hero-stat"><strong>11–14 y 18–19 Dic</strong> definición oficial</span>
       </div>
     </section>
 
@@ -127,6 +127,108 @@
           border-color: var(--orange, #f58220);
           color: #111c2c;
           box-shadow: 0 4px 12px rgba(245, 130, 32, 0.24);
+        }
+
+        /* PANEL COLAPSABLE: CRONOGRAMA GENERAL DE PLAYOFFS */
+        .schedule-details {
+          background: #fff;
+          border: 1px solid #e5e0d8;
+          border-left: 4px solid var(--blue, #173b63);
+          border-radius: 5px;
+          margin: 0 0 18px;
+          overflow: hidden;
+          box-shadow: 0 4px 14px rgba(8, 23, 41, 0.04);
+        }
+        .schedule-summary {
+          list-style: none;
+          cursor: pointer;
+          padding: 13px 16px;
+          background: #f8fafc;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 12px;
+          flex-wrap: wrap;
+          font-size: 0.86rem;
+          font-weight: 900;
+          color: var(--navy, #0c1b2d);
+          user-select: none;
+        }
+        .schedule-summary::-webkit-details-marker {
+          display: none;
+        }
+        .schedule-summary-left {
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+        }
+        .schedule-summary-meta {
+          font-size: 0.74rem;
+          font-weight: 800;
+          color: #a35f1d;
+          background: #fff3e4;
+          border: 1px solid #f0d7b7;
+          padding: 3px 9px;
+          border-radius: 999px;
+        }
+        .schedule-body {
+          padding: 14px 16px 16px;
+          border-top: 1px solid #eef2f6;
+        }
+        .schedule-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+          gap: 12px;
+        }
+        .schedule-day-card {
+          background: #fbf9f5;
+          border: 1px solid #e8e2d9;
+          border-radius: 4px;
+          padding: 11px 13px;
+        }
+        .schedule-day-head {
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 8px;
+          margin-bottom: 6px;
+          padding-bottom: 6px;
+          border-bottom: 1px solid #ebe5dc;
+        }
+        .schedule-day-title {
+          font-size: 0.82rem;
+          font-weight: 900;
+          color: var(--navy, #0c1b2d);
+          text-transform: uppercase;
+        }
+        .schedule-day-courts {
+          font-size: 0.69rem;
+          font-weight: 800;
+          color: var(--blue, #173b63);
+          background: #eef2f6;
+          padding: 2px 7px;
+          border-radius: 3px;
+          white-space: nowrap;
+        }
+        .schedule-day-list {
+          margin: 0;
+          padding-left: 16px;
+          font-size: 0.77rem;
+          color: var(--ink, #172231);
+          line-height: 1.5;
+        }
+        .schedule-day-list li {
+          margin-bottom: 3px;
+        }
+        .schedule-day-list li:last-child {
+          margin-bottom: 0;
+        }
+        .schedule-footnote {
+          margin: 12px 0 0;
+          font-size: 0.76rem;
+          color: var(--muted, #5e6b7a);
+          font-weight: 600;
+          line-height: 1.45;
         }
 
         /* BARRA DE MODO: "SI LAS ZONAS CERRARAN HOY" */
@@ -305,7 +407,7 @@
           flex-direction: column;
           justify-content: space-around;
           gap: 12px;
-          min-width: 215px;
+          min-width: 222px;
         }
         .bracket-round-header {
           text-align: center;
@@ -336,11 +438,44 @@
           border-bottom: 1px solid #eef2f6;
           display: flex;
           justify-content: space-between;
+          align-items: center;
           gap: 6px;
           text-transform: uppercase;
         }
         .bracket-match-label .tag-live {
           color: #b45309;
+        }
+        .bracket-match-schedule {
+          background: #f1f5f9;
+          border-bottom: 1px solid #e2e8f0;
+          padding: 4px 10px;
+          font-size: 0.69rem;
+          font-weight: 800;
+          color: var(--blue, #173b63);
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 6px;
+          flex-wrap: wrap;
+        }
+        .bracket-match-schedule.prime {
+          background: #fff3e4;
+          border-bottom-color: #f0d7b7;
+          color: #8b4513;
+        }
+        .schedule-court-pill {
+          background: #fff;
+          border: 1px solid #cbd5e1;
+          color: var(--navy, #0c1b2d);
+          font-size: 0.65rem;
+          font-weight: 900;
+          padding: 1px 6px;
+          border-radius: 3px;
+          white-space: nowrap;
+        }
+        .bracket-match-schedule.prime .schedule-court-pill {
+          border-color: #f5b971;
+          color: #9a4d08;
         }
         .bracket-slot {
           display: flex;
@@ -414,6 +549,43 @@
         .final-highlight {
           border: 2px solid var(--orange, #f58220);
           background: #fdf5eb;
+        }
+        .slot-pills {
+          display: inline-flex;
+          align-items: center;
+          gap: 4px;
+          flex-shrink: 0;
+        }
+        .slot-bye-pill {
+          font-size: 0.62rem;
+          font-weight: 900;
+          letter-spacing: 0.06em;
+          color: #166534;
+          background: #ecfdf5;
+          border: 1px solid #a7f3d0;
+          padding: 1px 5px;
+          border-radius: 3px;
+          white-space: nowrap;
+        }
+        .pj-warning {
+          background: #fff8eb;
+          border: 1px solid #f3d098;
+          border-left: 4px solid #d97706;
+          color: #6e4411;
+          padding: 10px 14px;
+          border-radius: 4px;
+          font-size: 0.8rem;
+          font-weight: 600;
+          margin: 0 0 14px;
+          line-height: 1.5;
+          display: flex;
+          gap: 8px;
+          align-items: flex-start;
+        }
+        .tabla-general td.pj-diff {
+          color: #b45309;
+          font-weight: 900;
+          background: #fff3e0;
         }
 
         /* TABLA GENERAL EN VIVO */
@@ -575,14 +747,98 @@
             padding: 9px 8px;
             font-size: 0.77rem;
           }
+          .schedule-grid {
+            grid-template-columns: 1fr;
+          }
         }
       </style>
 
       <span class="kicker">Fase Final · Eliminación Directa</span>
       <h2>Cuadros y Tablas Generales por Categoría</h2>
       <p style="font-size:0.9rem; color:var(--muted, #5e6b7a); margin-bottom: 14px; line-height: 1.55;">
-        Tabla general ordenada por <strong>Games a favor (GF) → Sets a favor (SF) → Puntos (Pts)</strong> (con diferencia de games <strong>DG</strong> como desempate). Prioridad de cruce: <strong>1° vs. último clasificado</strong>, ubicando a parejas de la misma zona en mitades opuestas siempre que sea posible.
+        Tabla general ordenada por <strong>Puntos (Pts) → Diferencia de sets (DS) → Diferencia de games (DG) → Games a favor (GF)</strong>, con igual cantidad de partidos jugados (se igualan tras la fecha interzonal). <strong>El 100% de las parejas juega:</strong> quienes no clasifican a Copa de Oro disputan la Copa de Plata, con pase directo (BYE) para los mejores ubicados cuando el cuadro no es completo. Cruces: <strong>1° vs. último clasificado</strong>, con 1° y 2° en mitades opuestas y evitando cruces de la misma zona en primera ronda siempre que sea posible.
       </p>
+
+      <!-- CRONOGRAMA GENERAL DE JORNADAS Y FRANJAS HORARIAS -->
+      <details class="schedule-details">
+        <summary class="schedule-summary">
+          <span class="schedule-summary-left">📅 Cronograma General de Playoffs por Jornada y Franja Horaria</span>
+          <span class="schedule-summary-meta">6 jornadas · 229 partidos · Clic para desplegar ▾</span>
+        </summary>
+        <div class="schedule-body">
+          <div class="schedule-grid">
+            <article class="schedule-day-card">
+              <div class="schedule-day-head">
+                <span class="schedule-day-title">Viernes 11 de Diciembre</span>
+                <span class="schedule-day-courts">Canchas 2, 4 y 6 · 21 partidos</span>
+              </div>
+              <ul class="schedule-day-list">
+                <li><strong>17:00 a 01:45</strong> (7 turnos de 75 min): 21 Octavos de Final de Copa de Oro (prioridad 8va, 7ma y 6ta Masc.).</li>
+              </ul>
+            </article>
+
+            <article class="schedule-day-card">
+              <div class="schedule-day-head">
+                <span class="schedule-day-title">Sábado 12 de Diciembre</span>
+                <span class="schedule-day-courts">Canchas 2, 4 y 6 · 39 partidos</span>
+              </div>
+              <ul class="schedule-day-list">
+                <li><strong>09:00 a 22:45</strong> (35 slots): 35 Octavos de Final de Copa de Oro restantes (cierra 100% Octavos Oro).</li>
+                <li><strong>22:45 a 01:15</strong> (4 slots): 4 Cuartos de Final de Copa de Oro (Suma 6 Masculina).</li>
+              </ul>
+            </article>
+
+            <article class="schedule-day-card">
+              <div class="schedule-day-head">
+                <span class="schedule-day-title">Domingo 13 de Diciembre</span>
+                <span class="schedule-day-courts">Canchas 1 a 6 · 78 partidos</span>
+              </div>
+              <ul class="schedule-day-list">
+                <li><strong>09:00 a 16:30</strong> (36 slots): 36 Cuartos de Final de Copa de Oro restantes (cierra 100% Cuartos Oro).</li>
+                <li><strong>16:30 a 20:15</strong> (18 slots): 16 partidos de 16avos de Plata (7ma y 8va Masc.) + 2 Octavos de Plata (Suma 11 y 8va Fem.).</li>
+                <li><strong>20:15 a 01:15</strong> (24 slots): 24 Octavos de Plata restantes (descanso garantizado ≥ 75 min tras 16avos).</li>
+              </ul>
+            </article>
+
+            <article class="schedule-day-card">
+              <div class="schedule-day-head">
+                <span class="schedule-day-title">Lunes 14 de Diciembre</span>
+                <span class="schedule-day-courts">Canchas 1 a 6 · 31 partidos</span>
+              </div>
+              <ul class="schedule-day-list">
+                <li><strong>18:00 a 00:15</strong> (30 slots): 30 Cuartos de Final de Copa de Plata.</li>
+                <li><strong>00:15 a 01:30</strong> (1 de 6 slots): Último Cuarto de Final de Copa de Plata (5 slots libres de colchón).</li>
+              </ul>
+            </article>
+
+            <article class="schedule-day-card">
+              <div class="schedule-day-head">
+                <span class="schedule-day-title">Viernes 18 de Diciembre</span>
+                <span class="schedule-day-courts">Canchas 1 a 6 · 40 partidos</span>
+              </div>
+              <ul class="schedule-day-list">
+                <li><strong>17:00 a 22:00</strong> (20 slots): 20 Semifinales de Copa de Plata (10 categorías × 2).</li>
+                <li><strong>20:45 a 01:45</strong> (20 slots + 2 libres): 20 Semifinales de Copa de Oro (Suma 11 y Suma 6 en horario central 20:45).</li>
+              </ul>
+            </article>
+
+            <article class="schedule-day-card">
+              <div class="schedule-day-head">
+                <span class="schedule-day-title">Sábado 19 de Diciembre</span>
+                <span class="schedule-day-courts">Canchas 1 a 6 · 20 partidos</span>
+              </div>
+              <ul class="schedule-day-list">
+                <li><strong>17:00 a 20:00</strong> (turnos de 90 min): 10 Finales de Copa de Plata + 2 Finales de Copa de Oro.</li>
+                <li><strong>20:00 a 23:00</strong> (4 canchas por turno): 8 Finales principales de Copa de Oro (incluye Suma 11 y Suma 6).</li>
+                <li><strong>23:00 hs:</strong> Premiación general de la Liga de Royal 2026.</li>
+              </ul>
+            </article>
+          </div>
+          <p class="schedule-footnote">
+            Turnos estándar de <strong>75 minutos</strong> (Viernes 11 al Viernes 18) y de <strong>90 minutos</strong> en la jornada de Finales (Sábado 19). Horarios asignados de forma fija y libre de choques de cancha, priorizando la franja prime (19:00 a 00:00 hs) para Copa de Oro de Suma 11 Femenina y Suma 6 Masculina.
+          </p>
+        </div>
+      </details>
 
       <!-- SELECTOR DE MODO EN VIVO -->
       <div class="simulador-bar" role="region" aria-label="Modo de visualización Si las zonas cerraran hoy">
@@ -593,7 +849,7 @@
         <div class="simulador-modes" id="modoSelector" role="tablist" aria-label="Elegir vista de Playoffs">
           <button type="button" class="modo-btn active" data-modo="cruces-hoy" role="tab" aria-selected="true">⚡ Cruces HOY</button>
           <button type="button" class="modo-btn" data-modo="tabla-hoy" role="tab" aria-selected="false">📊 Tabla General HOY</button>
-          <button type="button" class="modo-btn" data-modo="base" role="tab" aria-selected="false">📋 Cuadros Base (A definir)</button>
+          <button type="button" class="modo-btn" data-modo="base" role="tab" aria-selected="false">📋 Cuadros Base</button>
         </div>
       </div>
 
@@ -605,130 +861,415 @@
         (function () {
           'use strict';
 
+          // =====================================================================
+          // ESTRUCTURA DE PLAYOFFS · Padrón real auditado en cronograma.html
+          // - Copa de Oro: por posición en zona (+ mejores N de una posición).
+          // - Copa de Plata: TODAS las parejas que no clasifican a Oro (100% juega).
+          // - Si un cuadro no es potencia de 2, los mejores ubicados reciben BYE.
+          // =====================================================================
           const CATEGORIAS_CUADROS = [
             {
               id: '8va-masc',
               nombre: '8va Masculina',
               catCronograma: '8va Masculina',
-              zonas: '8 zonas (A a H)',
+              zonas: '8 zonas (A a H) · 37 parejas',
               reglaOro: 'Clasifican los 2 primeros de cada zona (16 parejas) a Octavos de Final de Oro.',
-              reglaPlata: 'Clasifican los 3° y 4° de cada zona (16 parejas) a Octavos de Final de Plata.',
-              oroRondas: 16,
-              plataRondas: 16,
-              reglaCalculo: { oroDirectosMaxPos: 2, oroMejoresPos: 0, oroMejoresCant: 0, plataRestantesPos: 0, plataDirectosPos: [3, 4], plataMejoresPos: 0, plataMejoresCant: 0 }
+              reglaPlata: 'Las 21 parejas restantes (3°, 4° y 5° de cada zona). Cuadro de 32: los 11 mejores de la Tabla Plata pasan directo a Octavos (BYE) y del 12° al 21° juegan 16avos.',
+              oroCupo: 16,
+              plataCupo: 21,
+              reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 0, mejoresCant: 0 }
             },
             {
               id: '7ma-masc',
               nombre: '7ma Masculina',
               catCronograma: '7ma Masculina',
-              zonas: '8 zonas (A a H)',
+              zonas: '8 zonas (A a H) · 43 parejas',
               reglaOro: 'Clasifican los 2 primeros de cada zona (16 parejas) a Octavos de Final de Oro.',
-              reglaPlata: 'Clasifican los 3° y 4° de cada zona (16 parejas) a Octavos de Final de Plata.',
-              oroRondas: 16,
-              plataRondas: 16,
-              reglaCalculo: { oroDirectosMaxPos: 2, oroMejoresPos: 0, oroMejoresCant: 0, plataRestantesPos: 0, plataDirectosPos: [3, 4], plataMejoresPos: 0, plataMejoresCant: 0 }
+              reglaPlata: 'Las 27 parejas restantes (del 3° en adelante de cada zona). Cuadro de 32: los 5 mejores de la Tabla Plata pasan directo a Octavos (BYE) y del 6° al 27° juegan 16avos.',
+              oroCupo: 16,
+              plataCupo: 27,
+              reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 0, mejoresCant: 0 }
             },
             {
               id: '6ta-masc',
               nombre: '6ta Masculina',
               catCronograma: '6ta Masculina',
-              zonas: '6 zonas (A a F)',
+              zonas: '6 zonas (A a F) · 31 parejas',
               reglaOro: 'Clasifican los 2 primeros de cada zona (12) + 4 mejores terceros (4) = 16 parejas a Octavos de Oro.',
-              reglaPlata: 'Los 2 terceros restantes + los 6 cuartos = 8 parejas a Cuartos de Final de Plata.',
-              oroRondas: 16,
-              plataRondas: 8,
-              reglaCalculo: { oroDirectosMaxPos: 2, oroMejoresPos: 3, oroMejoresCant: 4, plataRestantesPos: 3, plataDirectosPos: [4], plataMejoresPos: 0, plataMejoresCant: 0 }
+              reglaPlata: 'Los 2 terceros restantes + todos los 4°, 5° y 6° (15 parejas) a Octavos de Plata. El 1° de la Tabla Plata pasa directo a Cuartos (BYE).',
+              oroCupo: 16,
+              plataCupo: 15,
+              reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 3, mejoresCant: 4 }
             },
             {
               id: '5ta-masc',
               nombre: '5ta Masculina',
               catCronograma: '5ta Masculina',
-              zonas: '5 zonas (A a E)',
+              zonas: '5 zonas (A a E) · 22 parejas',
               reglaOro: 'Clasifican los 3 primeros de cada zona (15) + mejor cuarto (1) = 16 parejas a Octavos de Oro.',
-              reglaPlata: 'Los 4 cuartos restantes disputan Semifinales y Final de Copa de Plata.',
-              oroRondas: 16,
-              plataRondas: 4,
-              reglaCalculo: { oroDirectosMaxPos: 3, oroMejoresPos: 4, oroMejoresCant: 1, plataRestantesPos: 4, plataDirectosPos: [], plataMejoresPos: 0, plataMejoresCant: 0 }
+              reglaPlata: 'Los 4 cuartos restantes + los 2 quintos (6 parejas) a Cuartos de Plata. Los 2 mejores de la Tabla Plata pasan directo a Semifinales (BYE).',
+              oroCupo: 16,
+              plataCupo: 6,
+              reglaOroCalculo: { directosMaxPos: 3, mejoresPos: 4, mejoresCant: 1 }
             },
             {
               id: 'inic-fem',
               nombre: 'Iniciadas Femenino',
               catCronograma: 'Iniciadas Femenino',
-              zonas: '5 zonas (A a E)',
+              zonas: '5 zonas (A a E) · 22 parejas',
               reglaOro: 'Clasifican los 3 primeros de cada zona (15) + mejor cuarto (1) = 16 parejas a Octavos de Oro.',
-              reglaPlata: 'Los 4 cuartos restantes + mejores quintos clasifican a Cuartos de Final de Plata.',
-              oroRondas: 16,
-              plataRondas: 8,
-              reglaCalculo: { oroDirectosMaxPos: 3, oroMejoresPos: 4, oroMejoresCant: 1, plataRestantesPos: 4, plataDirectosPos: [], plataMejoresPos: 5, plataMejoresCant: 4 }
+              reglaPlata: 'Las 4 cuartas restantes + las 2 quintas (6 parejas) a Cuartos de Plata. Las 2 mejores de la Tabla Plata pasan directo a Semifinales (BYE).',
+              oroCupo: 16,
+              plataCupo: 6,
+              reglaOroCalculo: { directosMaxPos: 3, mejoresPos: 4, mejoresCant: 1 }
             },
             {
               id: 'suma11-fem',
               nombre: 'Suma 11 Femenina',
               catCronograma: 'Suma 11 Femenina',
-              zonas: '4 zonas (A a D)',
-              reglaOro: 'Clasifican los 2 primeros de cada zona (8 parejas) a Cuartos de Final de Oro.',
-              reglaPlata: 'Clasifican los 3° y 4° de cada zona (8 parejas) a Cuartos de Final de Plata.',
-              oroRondas: 8,
-              plataRondas: 8,
-              reglaCalculo: { oroDirectosMaxPos: 2, oroMejoresPos: 0, oroMejoresCant: 0, plataRestantesPos: 0, plataDirectosPos: [3, 4], plataMejoresPos: 0, plataMejoresCant: 0 }
+              zonas: '4 zonas (A a D) · 17 parejas',
+              reglaOro: 'Clasifican las 2 primeras de cada zona (8 parejas) a Cuartos de Final de Oro.',
+              reglaPlata: 'Las 9 parejas restantes (3°, 4° y 5°). Ronda previa: 8° vs. 9° de la Tabla Plata; las 7 mejores pasan directo a Cuartos (BYE).',
+              oroCupo: 8,
+              plataCupo: 9,
+              reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 0, mejoresCant: 0 }
             },
             {
               id: '7ma-fem',
               nombre: '7ma Femenina',
               catCronograma: '7ma Femenina',
-              zonas: '5 zonas (A a E)',
-              reglaOro: 'Clasifican los 3 primeros de cada zona (15) + mejor cuarto (1) = 16 parejas a Octavos de Oro.',
-              reglaPlata: 'Los 4 cuartos restantes + mejores quintos clasifican a Cuartos de Final de Plata.',
-              oroRondas: 16,
-              plataRondas: 8,
-              reglaCalculo: { oroDirectosMaxPos: 3, oroMejoresPos: 4, oroMejoresCant: 1, plataRestantesPos: 4, plataDirectosPos: [], plataMejoresPos: 5, plataMejoresCant: 4 }
+              zonas: '5 zonas (A a E) · 23 parejas',
+              reglaOro: 'Clasifican las 3 primeras de cada zona (15) + mejor cuarta (1) = 16 parejas a Octavos de Oro.',
+              reglaPlata: 'Las 4 cuartas restantes + las 3 quintas (7 parejas) a Cuartos de Plata. La 1° de la Tabla Plata pasa directo a Semifinales (BYE).',
+              oroCupo: 16,
+              plataCupo: 7,
+              reglaOroCalculo: { directosMaxPos: 3, mejoresPos: 4, mejoresCant: 1 }
             },
             {
               id: 'inic-masc',
               nombre: 'Iniciados Masculino',
               catCronograma: 'Iniciados Masculino',
-              zonas: '3 zonas (A a C)',
+              zonas: '3 zonas (A a C) · 16 parejas',
               reglaOro: 'Clasifican los 2 primeros de cada zona (6) + 2 mejores terceros (2) = 8 parejas a Cuartos de Oro.',
-              reglaPlata: 'El 3° restante + los 4° y 5° de cada zona + mejor 6° = 8 parejas a Cuartos de Plata.',
-              oroRondas: 8,
-              plataRondas: 8,
-              reglaCalculo: { oroDirectosMaxPos: 2, oroMejoresPos: 3, oroMejoresCant: 2, plataRestantesPos: 3, plataDirectosPos: [4, 5], plataMejoresPos: 6, plataMejoresCant: 1 }
+              reglaPlata: 'El 3° restante + todos los 4°, 5° y 6° (8 parejas) a Cuartos de Plata.',
+              oroCupo: 8,
+              plataCupo: 8,
+              reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 3, mejoresCant: 2 }
             },
             {
               id: '8va-fem',
               nombre: '8va Femenina',
               catCronograma: '8va Femenina',
-              zonas: '6 zonas (A a F)',
-              reglaOro: 'Clasifican los 2 primeros de cada zona (12) + 4 mejores terceros (4) = 16 parejas a Octavos de Oro.',
-              reglaPlata: 'Los 2 terceros restantes + los 6 cuartos = 8 parejas a Cuartos de Final de Plata.',
-              oroRondas: 16,
-              plataRondas: 8,
-              reglaCalculo: { oroDirectosMaxPos: 2, oroMejoresPos: 3, oroMejoresCant: 4, plataRestantesPos: 3, plataDirectosPos: [4], plataMejoresPos: 0, plataMejoresCant: 0 }
+              zonas: '6 zonas (A a F) · 26 parejas',
+              reglaOro: 'Clasifican las 2 primeras de cada zona (12) + 4 mejores terceras (4) = 16 parejas a Octavos de Oro.',
+              reglaPlata: 'Las 2 terceras restantes + todas las 4° y 5° (10 parejas). Las 6 mejores de la Tabla Plata pasan directo a Cuartos (BYE); 7° vs. 10° y 8° vs. 9° juegan Octavos.',
+              oroCupo: 16,
+              plataCupo: 10,
+              reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 3, mejoresCant: 4 }
             },
             {
               id: 'suma6-masc',
               nombre: 'Suma 6 / Suma 7 Masc.',
               catCronograma: 'Suma 6 Masculina',
-              zonas: '3 zonas (A a C · 12 parejas)',
-              reglaOro: 'Sin Octavos ni Plata. Clasifican los 2 primeros de cada zona (6) + 2 mejores terceros (2) = 8 parejas directo a Cuartos de Final.',
-              reglaPlata: 'Partido Interzonal sugerido (fecha regular): Celis / Mancuello (Zona A) vs. Lopez / Paz (Zona C).',
-              oroRondas: 8,
-              plataRondas: 0,
-              reglaCalculo: { oroDirectosMaxPos: 2, oroMejoresPos: 3, oroMejoresCant: 2, plataRestantesPos: 0, plataDirectosPos: [], plataMejoresPos: 0, plataMejoresCant: 0 }
+              zonas: '3 zonas (A a C) · 12 parejas',
+              reglaOro: 'Clasifican los 2 primeros de cada zona (6) + 2 mejores terceros (2) = 8 parejas a Cuartos de Final de Oro.',
+              reglaPlata: 'El 3° restante + los 4° de cada zona (4 parejas) disputan Semifinales y Final de Copa de Plata.',
+              oroCupo: 8,
+              plataCupo: 4,
+              reglaOroCalculo: { directosMaxPos: 2, mejoresPos: 3, mejoresCant: 2 }
             }
           ];
+
+          // =====================================================================
+          // MOTOR DETERMINISTA DE PROGRAMACIÓN DE PLAYOFFS (seed = 202612)
+          // - Cero colisiones de cancha: Vie 11 y Sáb 12 solo Canchas 2, 4 y 6;
+          //   Dom 13 al Sáb 19 Canchas 1 a 6.
+          // - Prioridad prime (19:00 a 00:00 hs) para Suma 6 y Suma 11 (Oro).
+          // - Descanso garantizado ≥ 75 min el Domingo 13 entre 16avos y Octavos.
+          // =====================================================================
+          const SCHEDULE_SEED = 202612;
+
+          function crearPRNG(seed) {
+            let a = seed >>> 0;
+            return function () {
+              a = (a + 0x6D2B79F5) >>> 0;
+              let t = Math.imul(a ^ (a >>> 15), 1 | a);
+              t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+              return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+            };
+          }
+
+          function mezclarDeterminista(arr, rng) {
+            const copia = arr.slice();
+            for (let i = copia.length - 1; i > 0; i--) {
+              const j = Math.floor(rng() * (i + 1));
+              const tmp = copia[i];
+              copia[i] = copia[j];
+              copia[j] = tmp;
+            }
+            return copia;
+          }
+
+          function expandirSlots(dia, turnos, canchas) {
+            const lista = [];
+            turnos.forEach(hora => {
+              canchas.forEach(cancha => {
+                lista.push({ dia, hora, cancha });
+              });
+            });
+            return lista;
+          }
+
+          function matchKey(catId, esPlata, roundSize, matchNum) {
+            return `${catId}|${esPlata ? 'PLATA' : 'ORO'}|${roundSize}|${matchNum}`;
+          }
+
+          function contarPartidosRonda(n, roundSize) {
+            if (n < 2) return 0;
+            let s = 2;
+            while (s < n) s *= 2;
+            if (roundSize > s) return 0;
+            if (roundSize === s) return n - (s / 2);
+            return roundSize / 2;
+          }
+
+          function construirCronogramaPlayoffs() {
+            const rng = crearPRNG(SCHEDULE_SEED);
+            const asignaciones = new Map();
+            const slotsUsados = new Set();
+
+            const asignar = (key, slot, prime = false) => {
+              const slotId = `${slot.dia}|${slot.hora}|${slot.cancha}`;
+              if (slotsUsados.has(slotId)) {
+                console.warn('Colisión de slot detectada:', slotId, key);
+              }
+              slotsUsados.add(slotId);
+              asignaciones.set(key, {
+                dia: slot.dia,
+                hora: slot.hora,
+                cancha: `Cancha ${slot.cancha}`,
+                prime
+              });
+            };
+
+            const listarClavesRonda = (catIds, esPlata, roundSize) => {
+              const claves = [];
+              catIds.forEach(catId => {
+                const cat = CATEGORIAS_CUADROS.find(c => c.id === catId);
+                if (!cat) return;
+                const cupo = esPlata ? cat.plataCupo : cat.oroCupo;
+                const cant = contarPartidosRonda(cupo, roundSize);
+                for (let m = 1; m <= cant; m++) {
+                  claves.push(matchKey(catId, esPlata, roundSize, m));
+                }
+              });
+              return claves;
+            };
+
+            const todasIds = CATEGORIAS_CUADROS.map(c => c.id);
+
+            // 1) OCTAVOS DE FINAL DE COPA DE ORO (56 partidos)
+            // Viernes 11 (21 slots, Canchas 2, 4, 6): prioridad 8va, 7ma y 6ta Masc.
+            const slotsVie11 = expandirSlots(
+              'Vie 11 Dic',
+              ['17:00 – 18:15', '18:15 – 19:30', '19:30 – 20:45', '20:45 – 22:00', '22:00 – 23:15', '23:15 – 00:30', '00:30 – 01:45'],
+              [2, 4, 6]
+            );
+            const slotsSab12Oct = [
+              ...expandirSlots(
+                'Sáb 12 Dic',
+                [
+                  '09:00 – 10:15', '10:15 – 11:30', '11:30 – 12:45', '12:45 – 14:00',
+                  '14:00 – 15:15', '15:15 – 16:30', '16:30 – 17:45', '17:45 – 19:00',
+                  '19:00 – 20:15', '20:15 – 21:30', '21:30 – 22:45'
+                ],
+                [2, 4, 6]
+              ),
+              { dia: 'Sáb 12 Dic', hora: '22:45 – 00:00', cancha: 2 },
+              { dia: 'Sáb 12 Dic', hora: '22:45 – 00:00', cancha: 4 }
+            ];
+
+            const octPrioritarios = mezclarDeterminista(
+              listarClavesRonda(['8va-masc', '7ma-masc', '6ta-masc'], false, 16),
+              rng
+            );
+            const octVie11 = octPrioritarios.slice(0, 21);
+            const octSab12 = mezclarDeterminista([
+              ...octPrioritarios.slice(21),
+              ...listarClavesRonda(['5ta-masc', 'inic-fem', '7ma-fem', '8va-fem'], false, 16)
+            ], rng);
+
+            octVie11.forEach((k, i) => asignar(k, slotsVie11[i]));
+            octSab12.forEach((k, i) => asignar(k, slotsSab12Oct[i]));
+
+            // 2) CUARTOS DE FINAL DE COPA DE ORO (40 partidos)
+            // Sáb 12 Dic (4 slots: 22:45 Cancha 6 + 00:00 Canchas 2, 4, 6) -> Suma 6 Masc.
+            const slotsSab12Cuartos = [
+              { dia: 'Sáb 12 Dic', hora: '22:45 – 00:00', cancha: 6 },
+              { dia: 'Sáb 12 Dic', hora: '00:00 – 01:15', cancha: 2 },
+              { dia: 'Sáb 12 Dic', hora: '00:00 – 01:15', cancha: 4 },
+              { dia: 'Sáb 12 Dic', hora: '00:00 – 01:15', cancha: 6 }
+            ];
+            for (let m = 1; m <= 4; m++) {
+              asignar(matchKey('suma6-masc', false, 8, m), slotsSab12Cuartos[m - 1], m === 1);
+            }
+
+            // Dom 13 Dic (36 slots, 09:00 a 16:30, Canchas 1 a 6):
+            // Suma 11 Fem. en el último turno de Cuartos (15:15, Canchas 1 a 4)
+            for (let m = 1; m <= 4; m++) {
+              asignar(
+                matchKey('suma11-fem', false, 8, m),
+                { dia: 'Dom 13 Dic', hora: '15:15 – 16:30', cancha: m },
+                false
+              );
+            }
+            const slotsDom13CuartosResto = [
+              ...expandirSlots(
+                'Dom 13 Dic',
+                ['09:00 – 10:15', '10:15 – 11:30', '11:30 – 12:45', '12:45 – 14:00', '14:00 – 15:15'],
+                [1, 2, 3, 4, 5, 6]
+              ),
+              { dia: 'Dom 13 Dic', hora: '15:15 – 16:30', cancha: 5 },
+              { dia: 'Dom 13 Dic', hora: '15:15 – 16:30', cancha: 6 }
+            ];
+            const cuartosOroResto = mezclarDeterminista(
+              listarClavesRonda(
+                todasIds.filter(id => id !== 'suma6-masc' && id !== 'suma11-fem'),
+                false,
+                8
+              ),
+              rng
+            );
+            cuartosOroResto.forEach((k, i) => asignar(k, slotsDom13CuartosResto[i]));
+
+            // 3) DOMINGO 13 · 16AVOS DE PLATA (16) + 2 OCTAVOS DE PLATA (16:30 a 20:15)
+            const slotsDom13BloqueB = expandirSlots(
+              'Dom 13 Dic',
+              ['16:30 – 17:45', '17:45 – 19:00', '19:00 – 20:15'],
+              [1, 2, 3, 4, 5, 6]
+            );
+            const partidosBloqueB = mezclarDeterminista([
+              ...listarClavesRonda(['7ma-masc', '8va-masc'], true, 32),
+              matchKey('suma11-fem', true, 16, 1),
+              matchKey('8va-fem', true, 16, 1)
+            ], rng);
+            partidosBloqueB.forEach((k, i) => asignar(k, slotsDom13BloqueB[i]));
+
+            // 4) DOMINGO 13 · 24 OCTAVOS DE PLATA RESTANTES (20:15 a 01:15)
+            // Regla de descanso: 20:15 solo categorías SIN 16avos (8va-fem #2 + 5 de 6ta-masc).
+            // 7ma-masc y 8va-masc arrancan desde 21:30 (mínimo 75 min de descanso).
+            const slotsDom13_2015 = expandirSlots('Dom 13 Dic', ['20:15 – 21:30'], [1, 2, 3, 4, 5, 6]);
+            const oct6taPlata = mezclarDeterminista(listarClavesRonda(['6ta-masc'], true, 16), rng);
+            const octPlata2015 = mezclarDeterminista([
+              matchKey('8va-fem', true, 16, 2),
+              ...oct6taPlata.slice(0, 5)
+            ], rng);
+            octPlata2015.forEach((k, i) => asignar(k, slotsDom13_2015[i]));
+
+            const slotsDom13TardeNoche = expandirSlots(
+              'Dom 13 Dic',
+              ['21:30 – 22:45', '22:45 – 00:00', '00:00 – 01:15'],
+              [1, 2, 3, 4, 5, 6]
+            );
+            const octPlataPostDescanso = mezclarDeterminista([
+              ...oct6taPlata.slice(5),
+              ...listarClavesRonda(['8va-masc', '7ma-masc'], true, 16)
+            ], rng);
+            octPlataPostDescanso.forEach((k, i) => asignar(k, slotsDom13TardeNoche[i]));
+
+            // 5) LUNES 14 · 31 CUARTOS DE FINAL DE COPA DE PLATA (18:00 a 01:30)
+            const slotsLun14 = [
+              ...expandirSlots(
+                'Lun 14 Dic',
+                ['18:00 – 19:15', '19:15 – 20:30', '20:30 – 21:45', '21:45 – 23:00', '23:00 – 00:15'],
+                [1, 2, 3, 4, 5, 6]
+              ),
+              { dia: 'Lun 14 Dic', hora: '00:15 – 01:30', cancha: 1 }
+            ];
+            const cuartosPlata = mezclarDeterminista(listarClavesRonda(todasIds, true, 8), rng);
+            cuartosPlata.forEach((k, i) => asignar(k, slotsLun14[i]));
+
+            // 6) VIERNES 18 · 20 SEMIFINALES DE PLATA + 20 SEMIFINALES DE ORO
+            const slotsVie18SemisPlata = [
+              ...expandirSlots(
+                'Vie 18 Dic',
+                ['17:00 – 18:15', '18:15 – 19:30', '19:30 – 20:45'],
+                [1, 2, 3, 4, 5, 6]
+              ),
+              { dia: 'Vie 18 Dic', hora: '20:45 – 22:00', cancha: 5 },
+              { dia: 'Vie 18 Dic', hora: '20:45 – 22:00', cancha: 6 }
+            ];
+            const semisPlata = mezclarDeterminista(listarClavesRonda(todasIds, true, 4), rng);
+            semisPlata.forEach((k, i) => asignar(k, slotsVie18SemisPlata[i]));
+
+            // Prioridad prime Semifinales de Oro: Suma 11 y Suma 6 a las 20:45 (Canchas 1 a 4)
+            asignar(matchKey('suma11-fem', false, 4, 1), { dia: 'Vie 18 Dic', hora: '20:45 – 22:00', cancha: 1 }, true);
+            asignar(matchKey('suma11-fem', false, 4, 2), { dia: 'Vie 18 Dic', hora: '20:45 – 22:00', cancha: 2 }, true);
+            asignar(matchKey('suma6-masc', false, 4, 1), { dia: 'Vie 18 Dic', hora: '20:45 – 22:00', cancha: 3 }, true);
+            asignar(matchKey('suma6-masc', false, 4, 2), { dia: 'Vie 18 Dic', hora: '20:45 – 22:00', cancha: 4 }, true);
+
+            const slotsVie18SemisOroResto = [
+              ...expandirSlots('Vie 18 Dic', ['22:00 – 23:15', '23:15 – 00:30'], [1, 2, 3, 4, 5, 6]),
+              ...expandirSlots('Vie 18 Dic', ['00:30 – 01:45'], [1, 2, 3, 4])
+            ];
+            const semisOroResto = mezclarDeterminista(
+              listarClavesRonda(
+                todasIds.filter(id => id !== 'suma11-fem' && id !== 'suma6-masc'),
+                false,
+                4
+              ),
+              rng
+            );
+            semisOroResto.forEach((k, i) => asignar(k, slotsVie18SemisOroResto[i]));
+
+            // 7) SÁBADO 19 · 10 FINALES DE PLATA + 10 FINALES DE ORO (turnos de 90 min)
+            const slotsSab19Plata = [
+              ...expandirSlots('Sáb 19 Dic', ['17:00 – 18:30'], [1, 2, 3, 4, 5, 6]),
+              ...expandirSlots('Sáb 19 Dic', ['18:30 – 20:00'], [1, 2, 3, 4])
+            ];
+            const finalesPlata = mezclarDeterminista(listarClavesRonda(todasIds, true, 2), rng);
+            finalesPlata.forEach((k, i) => asignar(k, slotsSab19Plata[i]));
+
+            // Finales de Oro: Suma 11 (20:00 Cancha 1) y Suma 6 (21:30 Cancha 1) garantizadas en bloque prime
+            asignar(matchKey('suma11-fem', false, 2, 1), { dia: 'Sáb 19 Dic', hora: '20:00 – 21:30', cancha: 1 }, true);
+            asignar(matchKey('suma6-masc', false, 2, 1), { dia: 'Sáb 19 Dic', hora: '21:30 – 23:00', cancha: 1 }, true);
+
+            const slotsSab19OroResto = [
+              { dia: 'Sáb 19 Dic', hora: '18:30 – 20:00', cancha: 5 },
+              { dia: 'Sáb 19 Dic', hora: '18:30 – 20:00', cancha: 6 },
+              { dia: 'Sáb 19 Dic', hora: '20:00 – 21:30', cancha: 2 },
+              { dia: 'Sáb 19 Dic', hora: '20:00 – 21:30', cancha: 3 },
+              { dia: 'Sáb 19 Dic', hora: '20:00 – 21:30', cancha: 4 },
+              { dia: 'Sáb 19 Dic', hora: '21:30 – 23:00', cancha: 2 },
+              { dia: 'Sáb 19 Dic', hora: '21:30 – 23:00', cancha: 3 },
+              { dia: 'Sáb 19 Dic', hora: '21:30 – 23:00', cancha: 4 }
+            ];
+            const finalesOroResto = mezclarDeterminista(
+              listarClavesRonda(
+                todasIds.filter(id => id !== 'suma11-fem' && id !== 'suma6-masc'),
+                false,
+                2
+              ),
+              rng
+            );
+            finalesOroResto.forEach((k, i) => asignar(k, slotsSab19OroResto[i]));
+
+            return asignaciones;
+          }
+
+          const CRONOGRAMA_PLAYOFFS = construirCronogramaPlayoffs();
 
           const esc = (str) => String(str ?? '').replace(/[&<>"']/g, c => ({
             '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
           }[c]));
 
-          // Criterio oficial de Tabla General: GF desc -> SF desc -> Pts desc -> DG desc -> DS desc
+          // Criterio oficial de Tabla General (con igual cantidad de PJ, que se
+          // iguala tras la fecha interzonal): Pts desc -> DS desc -> DG desc -> GF desc
           function compararGeneral(a, b) {
-            return (b.gf - a.gf)
-              || (b.sf - a.sf)
-              || (b.pts - a.pts)
-              || (b.dg - a.dg)
+            return (b.pts - a.pts)
               || (b.ds - a.ds)
+              || (b.dg - a.dg)
+              || (b.gf - a.gf)
               || a.zona.localeCompare(b.zona, 'es');
           }
 
@@ -757,256 +1298,290 @@
               return null;
             }
             const todas = datosPorCategoria.get(cat.catCronograma);
-            const r = cat.reglaCalculo;
-
-            const oroPool = [];
-            const plataPool = [];
-            const usados = new Set();
+            if (!todas.length) return null;
+            const r = cat.reglaOroCalculo;
+            const oroIds = new Set();
 
             // 1) Clasificados directos a Oro por posición en zona (ej. 1° y 2°, o 1° a 3°)
-            for (const p of todas) {
-              if (p.posZona <= r.oroDirectosMaxPos) {
-                oroPool.push(p);
-                usados.add(p.uid);
-              }
-            }
+            todas.forEach(p => {
+              if (p.posZona <= r.directosMaxPos) oroIds.add(p.uid);
+            });
 
             // 2) Mejores N de una posición específica a Oro (ej. 4 mejores 3° o mejor 4°)
-            let restantesDeCorteOro = [];
-            if (r.oroMejoresPos > 0 && r.oroMejoresCant > 0) {
-              const candidatos = todas.filter(p => p.posZona === r.oroMejoresPos).sort(compararGeneral);
-              const entran = candidatos.slice(0, r.oroMejoresCant);
-              restantesDeCorteOro = candidatos.slice(r.oroMejoresCant);
-              for (const p of entran) {
-                oroPool.push(p);
-                usados.add(p.uid);
-              }
+            if (r.mejoresPos > 0 && r.mejoresCant > 0) {
+              todas
+                .filter(p => p.posZona === r.mejoresPos)
+                .sort(compararGeneral)
+                .slice(0, r.mejoresCant)
+                .forEach(p => oroIds.add(p.uid));
             }
 
-            // 3) Clasificados a Plata (si la categoría tiene Copa de Plata)
-            if (cat.plataRondas > 0) {
-              if (r.plataRestantesPos > 0 && r.plataRestantesPos === r.oroMejoresPos) {
-                for (const p of restantesDeCorteOro) {
-                  plataPool.push(p);
-                  usados.add(p.uid);
-                }
-              }
-              if (Array.isArray(r.plataDirectosPos) && r.plataDirectosPos.length > 0) {
-                for (const p of todas) {
-                  if (!usados.has(p.uid) && r.plataDirectosPos.includes(p.posZona)) {
-                    plataPool.push(p);
-                    usados.add(p.uid);
-                  }
-                }
-              }
-              if (r.plataMejoresPos > 0 && r.plataMejoresCant > 0) {
-                const candidatosPlata = todas
-                  .filter(p => !usados.has(p.uid) && p.posZona === r.plataMejoresPos)
-                  .sort(compararGeneral)
-                  .slice(0, r.plataMejoresCant);
-                for (const p of candidatosPlata) {
-                  plataPool.push(p);
-                  usados.add(p.uid);
-                }
-              }
-            }
-
-            // 4) Ordenar cada copa según criterio de Tabla General (GF -> SF -> Pts -> DG)
-            const oroOrdenado = oroPool.slice().sort(compararGeneral).map((p, idx) => ({
-              ...p,
-              copa: 'ORO',
-              seedNum: idx + 1,
-              seedLabel: `#${idx + 1}`
-            }));
-
-            const plataOrdenado = plataPool.slice().sort(compararGeneral).map((p, idx) => ({
-              ...p,
-              copa: 'PLATA',
-              seedNum: idx + 1,
-              seedLabel: `P${idx + 1}`
-            }));
-
-            const fueraOrdenado = todas
-              .filter(p => !usados.has(p.uid))
+            // 3) Copa de Plata: el 100% de las parejas que no clasifican a Oro
+            const oro = todas
+              .filter(p => oroIds.has(p.uid))
               .sort(compararGeneral)
-              .map(p => ({
-                ...p,
-                copa: 'FUERA',
-                seedNum: null,
-                seedLabel: '—'
-              }));
+              .map((p, idx) => ({ ...p, copa: 'ORO', seedNum: idx + 1, seedLabel: `#${idx + 1}` }));
+
+            const plata = todas
+              .filter(p => !oroIds.has(p.uid))
+              .sort(compararGeneral)
+              .map((p, idx) => ({ ...p, copa: 'PLATA', seedNum: idx + 1, seedLabel: `P${idx + 1}` }));
+
+            // 4) Control de partidos jugados (el criterio asume igual cantidad de PJ)
+            const pjValores = todas.map(p => p.pj);
+            const pjMin = Math.min(...pjValores);
+            const pjMax = Math.max(...pjValores);
 
             return {
-              oro: oroOrdenado,
-              plata: plataOrdenado,
-              fuera: fueraOrdenado,
-              tablaCompleta: [...oroOrdenado, ...plataOrdenado, ...fueraOrdenado]
+              oro,
+              plata,
+              tablaCompleta: [...oro, ...plata],
+              pjMin,
+              pjMax,
+              pjDesparejo: pjMin !== pjMax
             };
           }
 
-          function renderSlotHTML(seedLabel, fallbackText, seedIndex, listaCopa, esPlata, usarProyeccion) {
-            const badgeClass = esPlata ? 'seed-badge plata' : 'seed-badge';
-            if (!usarProyeccion || !listaCopa) {
-              return `
-                <div class="bracket-slot">
-                  <span class="slot-tbd"><span class="${badgeClass}">${esc(seedLabel)}</span>${esc(fallbackText)}</span>
-                </div>
-              `;
-            }
+          // ---------------------------------------------------------------------
+          // GENERADOR DE CUADROS (cualquier cantidad de parejas, con soporte BYE)
+          // ---------------------------------------------------------------------
+          const RONDAS = {
+            32: { nombre: '16avos de Final', corto: '16avos', cod: 'R' },
+            16: { nombre: 'Octavos de Final', corto: 'Octavos', cod: 'G' },
+            8: { nombre: 'Cuartos de Final', corto: 'Cuartos', cod: 'C' },
+            4: { nombre: 'Semifinales', corto: 'Semifinal', cod: 'SF' },
+            2: { nombre: 'Final', corto: 'Final', cod: 'F' }
+          };
+          const BYE_PILL = '<span class="slot-bye-pill" title="Pase directo por mejor ubicación en la tabla">BYE</span>';
 
-            const equipo = listaCopa[seedIndex];
+          function tamanoCuadro(n) {
+            let s = 2;
+            while (s < n) s *= 2;
+            return s;
+          }
+
+          function nombreRondaInicial(n) {
+            const ronda = RONDAS[tamanoCuadro(n)];
+            return ronda ? ronda.nombre : `Cuadro de ${tamanoCuadro(n)}`;
+          }
+
+          // Orden estándar de siembra: 1 y 2 en mitades opuestas, 1 vs. último, etc.
+          function ordenSemillas(S) {
+            let orden = [1, 2];
+            while (orden.length < S) {
+              const m = orden.length * 2;
+              orden = orden.flatMap(s => [s, m + 1 - s]);
+            }
+            return orden;
+          }
+
+          // Pares de 1ª ronda. La mitad inferior se espeja para que el 2° quede abajo.
+          function armarPrimeraRonda(S) {
+            const orden = ordenSemillas(S);
+            const pares = [];
+            for (let i = 0; i < orden.length; i += 2) {
+              pares.push({ a: orden[i], b: orden[i + 1], ajuste: false });
+            }
+            if (pares.length < 2) return pares;
+            const mitad = pares.length / 2;
+            return pares.slice(0, mitad).concat(pares.slice(mitad).reverse());
+          }
+
+          // Evita cruces de la misma zona en 1ª ronda intercambiando al rival
+          // (semilla más baja) con el de otro partido, priorizando la misma mitad
+          // del cuadro y la semilla más cercana. Nunca toca los BYE.
+          function evitarMismaZona(partidos, lista, n) {
+            const zonaDe = (s) => (lista[s - 1] ? lista[s - 1].zona : null);
+            const esReal = (p) => p.b <= n;
+            const mitad = partidos.length / 2;
+            const mitadDe = (idx) => (idx < mitad ? 0 : 1);
+
+            partidos.forEach((p, i) => {
+              if (!esReal(p) || zonaDe(p.a) !== zonaDe(p.b)) return;
+              const candidatos = partidos
+                .map((q, j) => ({ q, j }))
+                .filter(({ q, j }) => j !== i && esReal(q))
+                .sort((x, y) =>
+                  (Number(mitadDe(x.j) !== mitadDe(i)) - Number(mitadDe(y.j) !== mitadDe(i)))
+                  || (Math.abs(x.q.b - p.b) - Math.abs(y.q.b - p.b))
+                );
+              for (const { q } of candidatos) {
+                if (zonaDe(p.a) !== zonaDe(q.b) && zonaDe(q.a) !== zonaDe(p.b)) {
+                  const tmp = p.b;
+                  p.b = q.b;
+                  q.b = tmp;
+                  p.ajuste = true;
+                  q.ajuste = true;
+                  break;
+                }
+              }
+            });
+          }
+
+          function slotSemillaHTML(seed, lista, esPlata, tablaRef, extraHTML = '') {
+            const badgeClass = esPlata ? 'seed-badge plata' : 'seed-badge';
+            const label = `${esPlata ? 'P' : '#'}${seed}`;
+            const equipo = lista ? lista[seed - 1] : null;
+
             if (!equipo) {
               return `
                 <div class="bracket-slot">
-                  <span class="slot-bye"><span class="${badgeClass}">${esc(seedLabel)}</span>Libre (BYE)</span>
+                  <span class="slot-tbd"><span class="${badgeClass}">${esc(label)}</span>${esc(`${seed}° ${tablaRef}`)}</span>
+                  ${extraHTML ? `<span class="slot-pills">${extraHTML}</span>` : ''}
                 </div>
               `;
             }
 
             const pillClass = esPlata ? 'slot-zona-pill plata' : 'slot-zona-pill';
+            const dsStr = equipo.ds > 0 ? `+${equipo.ds}` : String(equipo.ds);
+            const dgStr = equipo.dg > 0 ? `+${equipo.dg}` : String(equipo.dg);
             return `
               <div class="bracket-slot">
-                <span class="slot-live"><span class="${badgeClass}">${esc(seedLabel)}</span>${esc(equipo.pareja)}</span>
-                <span class="${pillClass}" title="${esc(equipo.zona)} · ${equipo.posZona}° en su zona (${equipo.gf} GF · ${equipo.pts} pts)">${esc(equipo.zonaCorta)}</span>
+                <span class="slot-live"><span class="${badgeClass}">${esc(label)}</span>${esc(equipo.pareja)}</span>
+                <span class="slot-pills">
+                  ${extraHTML}
+                  <span class="${pillClass}" title="${esc(equipo.zona)} · ${equipo.posZona}° en su zona (${equipo.pts} pts · DS ${dsStr} · DG ${dgStr} · GF ${equipo.gf})">${esc(equipo.zonaCorta)}</span>
+                </span>
               </div>
             `;
           }
 
-          function crearPartidoRondaInicialHTML(etiqueta, seed1Num, fallback1, seed2Num, fallback2, listaCopa, esPlata, usarProyeccion, esFinal) {
-            const prefix = esPlata ? 'P' : '#';
-            const s1 = `${prefix}${seed1Num}`;
-            const s2 = `${prefix}${seed2Num}`;
-            const finalClass = esFinal ? ' final-highlight' : '';
-
-            let estadoDerecha = '<span>A definir</span>';
-            if (usarProyeccion && listaCopa) {
-              const eq1 = listaCopa[seed1Num - 1];
-              const eq2 = listaCopa[seed2Num - 1];
-              if (eq1 && !eq2) {
-                estadoDerecha = `<span class="tag-live">Avanza ${esc(s1)}</span>`;
-              } else {
-                estadoDerecha = '<span class="tag-live">Proyección HOY</span>';
-              }
-            }
-
-            return `
-              <div class="bracket-match${finalClass}">
-                <div class="bracket-match-label">
-                  <span>${esc(etiqueta)}</span>
-                  ${estadoDerecha}
-                </div>
-                ${renderSlotHTML(s1, fallback1, seed1Num - 1, listaCopa, esPlata, usarProyeccion)}
-                ${renderSlotHTML(s2, fallback2, seed2Num - 1, listaCopa, esPlata, usarProyeccion)}
-              </div>
-            `;
-          }
-
-          function crearPartidoPosteriorHTML(etiqueta, s1, n1, s2, n2, esPlata, esFinal) {
+          function slotGanadorHTML(cod, texto, esPlata) {
             const badgeClass = esPlata ? 'seed-badge plata' : 'seed-badge';
-            const finalClass = esFinal ? ' final-highlight' : '';
             return `
-              <div class="bracket-match${finalClass}">
+              <div class="bracket-slot">
+                <span class="slot-tbd"><span class="${badgeClass}">${esc(cod)}</span>${esc(texto)}</span>
+              </div>
+            `;
+          }
+
+          function partidoHTML(etiqueta, estadoHTML, slot1, slot2, esFinal, prog) {
+            const progHTML = prog
+              ? `
+                <div class="bracket-match-schedule${prog.prime ? ' prime' : ''}">
+                  <span>📅 ${esc(prog.dia)} · ${esc(prog.hora)}</span>
+                  <span class="schedule-court-pill">${esc(prog.cancha)}</span>
+                </div>
+              `
+              : '';
+            return `
+              <div class="bracket-match${esFinal ? ' final-highlight' : ''}">
                 <div class="bracket-match-label">
                   <span>${esc(etiqueta)}</span>
-                  <span>A definir</span>
+                  ${estadoHTML}
                 </div>
-                <div class="bracket-slot">
-                  <span class="slot-tbd"><span class="${badgeClass}">${esc(s1)}</span>${esc(n1)}</span>
-                </div>
-                <div class="bracket-slot">
-                  <span class="slot-tbd"><span class="${badgeClass}">${esc(s2)}</span>${esc(n2)}</span>
+                ${progHTML}
+                ${slot1}
+                ${slot2}
+              </div>
+            `;
+          }
+
+          function generarCuadroHTML(catId, cantidad, esPlata, listaCopa, usarProyeccion) {
+            const n = Math.floor(cantidad || 0);
+            if (n < 2) {
+              return `<div class="fetch-fallback-notice">No hay parejas suficientes para armar este cuadro.</div>`;
+            }
+
+            const tablaRef = esPlata ? 'Tabla Plata' : 'Tabla General';
+            const lista = usarProyeccion && listaCopa ? listaCopa : null;
+            const S = tamanoCuadro(n);
+            const byes = S - n;
+            const etiquetaPartido = (size, k) => (size === 2
+              ? (esPlata ? 'Final Copa de Plata' : 'Final Campeonato')
+              : `${RONDAS[size].corto} ${k}`);
+            const headerRonda = (size) => (size === 2 ? '🏆 Final' : `${RONDAS[size].nombre} (${size})`);
+
+            const primera = armarPrimeraRonda(S);
+            if (lista) evitarMismaZona(primera, lista, n);
+
+            const columnas = [];
+
+            // 1ª ronda: solo partidos reales. Los BYE avanzan directo a la ronda siguiente.
+            const partidosR1 = [];
+            let refs = [];
+            let num = 0;
+            primera.forEach(p => {
+              if (p.b > n) {
+                refs.push({ tipo: 'bye', seed: p.a });
+                return;
+              }
+              num += 1;
+              const etiqueta = etiquetaPartido(S, num);
+              const prog = CRONOGRAMA_PLAYOFFS.get(matchKey(catId, esPlata, S, num));
+              const estado = lista
+                ? `<span class="tag-live">Proyección HOY${p.ajuste ? ' · ajuste zona' : ''}</span>`
+                : '';
+              partidosR1.push(partidoHTML(
+                etiqueta,
+                estado,
+                slotSemillaHTML(p.a, lista, esPlata, tablaRef),
+                slotSemillaHTML(p.b, lista, esPlata, tablaRef),
+                S === 2,
+                prog
+              ));
+              refs.push({ tipo: 'ganador', cod: `${RONDAS[S].cod}${num}`, texto: `Ganador ${etiqueta}` });
+            });
+
+            columnas.push({
+              header: byes > 0
+                ? `${RONDAS[S].nombre} · Ronda previa (${n - byes} parejas · ${byes} BYE)`
+                : headerRonda(S),
+              html: partidosR1.join('')
+            });
+
+            // Rondas siguientes
+            let size = S / 2;
+            while (size >= 2) {
+              const partidos = [];
+              const nuevasRefs = [];
+              for (let k = 0; k < refs.length; k += 2) {
+                const m = k / 2 + 1;
+                const etiqueta = etiquetaPartido(size, m);
+                const prog = CRONOGRAMA_PLAYOFFS.get(matchKey(catId, esPlata, size, m));
+                const izq = refs[k];
+                const der = refs[k + 1];
+                const slot = (ref) => (ref.tipo === 'bye'
+                  ? slotSemillaHTML(ref.seed, lista, esPlata, tablaRef, BYE_PILL)
+                  : slotGanadorHTML(ref.cod, ref.texto, esPlata));
+                const definido = lista && izq.tipo === 'bye' && der.tipo === 'bye';
+                partidos.push(partidoHTML(
+                  etiqueta,
+                  definido ? '<span class="tag-live">Proyección HOY</span>' : '',
+                  slot(izq),
+                  slot(der),
+                  size === 2,
+                  prog
+                ));
+                nuevasRefs.push({ tipo: 'ganador', cod: `${RONDAS[size].cod}${m}`, texto: `Ganador ${etiqueta}` });
+              }
+              columnas.push({ header: headerRonda(size), html: partidos.join('') });
+              refs = nuevasRefs;
+              size /= 2;
+            }
+
+            const minWidth = Math.max(520, columnas.length * 246);
+            return `
+              <div class="bracket-scroll">
+                <div class="bracket-grid" style="min-width: ${minWidth}px;">
+                  ${columnas.map(c => `
+                    <div class="bracket-round">
+                      <div class="bracket-round-header">${esc(c.header)}</div>
+                      ${c.html}
+                    </div>
+                  `).join('')}
                 </div>
               </div>
             `;
           }
 
-          function generarCuadroHTML(cantidad, esPlata, listaCopa, usarProyeccion) {
-            const tablaRef = esPlata ? 'Tabla Plata' : 'Tabla General';
-            if (cantidad === 16) {
-              const octavos = [
-                ['Octavos 1 · Mitad Sup.', 1, `1° ${tablaRef}`, 16, `16° ${tablaRef}`],
-                ['Octavos 2 · Mitad Sup.', 8, `8° ${tablaRef}`, 9, `9° ${tablaRef}`],
-                ['Octavos 3 · Mitad Sup.', 5, `5° ${tablaRef}`, 12, `12° ${tablaRef}`],
-                ['Octavos 4 · Mitad Sup.', 4, `4° ${tablaRef}`, 13, `13° ${tablaRef}`],
-                ['Octavos 5 · Mitad Inf.', 3, `3° ${tablaRef}`, 14, `14° ${tablaRef}`],
-                ['Octavos 6 · Mitad Inf.', 6, `6° ${tablaRef}`, 11, `11° ${tablaRef}`],
-                ['Octavos 7 · Mitad Inf.', 7, `7° ${tablaRef}`, 10, `10° ${tablaRef}`],
-                ['Octavos 8 · Mitad Inf.', 2, `2° ${tablaRef}`, 15, `15° ${tablaRef}`]
-              ];
-              return `
-                <div class="bracket-scroll">
-                  <div class="bracket-grid">
-                    <div class="bracket-round">
-                      <div class="bracket-round-header">Octavos de Final (16)</div>
-                      ${octavos.map(m => crearPartidoRondaInicialHTML(m[0], m[1], m[2], m[3], m[4], listaCopa, esPlata, usarProyeccion, false)).join('')}
-                    </div>
-                    <div class="bracket-round">
-                      <div class="bracket-round-header">Cuartos de Final (8)</div>
-                      ${crearPartidoPosteriorHTML('Cuartos 1', 'G1', 'Ganador Octavos 1', 'G2', 'Ganador Octavos 2', esPlata, false)}
-                      ${crearPartidoPosteriorHTML('Cuartos 2', 'G3', 'Ganador Octavos 3', 'G4', 'Ganador Octavos 4', esPlata, false)}
-                      ${crearPartidoPosteriorHTML('Cuartos 3', 'G5', 'Ganador Octavos 5', 'G6', 'Ganador Octavos 6', esPlata, false)}
-                      ${crearPartidoPosteriorHTML('Cuartos 4', 'G7', 'Ganador Octavos 7', 'G8', 'Ganador Octavos 8', esPlata, false)}
-                    </div>
-                    <div class="bracket-round">
-                      <div class="bracket-round-header">Semifinales (4)</div>
-                      ${crearPartidoPosteriorHTML('Semifinal 1', 'C1', 'Ganador Cuartos 1', 'C2', 'Ganador Cuartos 2', esPlata, false)}
-                      ${crearPartidoPosteriorHTML('Semifinal 2', 'C3', 'Ganador Cuartos 3', 'C4', 'Ganador Cuartos 4', esPlata, false)}
-                    </div>
-                    <div class="bracket-round">
-                      <div class="bracket-round-header">🏆 Final</div>
-                      ${crearPartidoPosteriorHTML(esPlata ? 'Final Copa de Plata' : 'Final Campeonato', 'SF1', 'Ganador Semifinal 1', 'SF2', 'Ganador Semifinal 2', esPlata, true)}
-                    </div>
-                  </div>
-                </div>
-              `;
-            }
-
-            if (cantidad === 8) {
-              const cuartos = [
-                ['Cuartos 1 · Mitad Sup.', 1, `1° ${tablaRef}`, 8, `8° ${tablaRef}`],
-                ['Cuartos 2 · Mitad Sup.', 4, `4° ${tablaRef}`, 5, `5° ${tablaRef}`],
-                ['Cuartos 3 · Mitad Inf.', 3, `3° ${tablaRef}`, 6, `6° ${tablaRef}`],
-                ['Cuartos 4 · Mitad Inf.', 2, `2° ${tablaRef}`, 7, `7° ${tablaRef}`]
-              ];
-              return `
-                <div class="bracket-scroll">
-                  <div class="bracket-grid">
-                    <div class="bracket-round">
-                      <div class="bracket-round-header">Cuartos de Final (8)</div>
-                      ${cuartos.map(m => crearPartidoRondaInicialHTML(m[0], m[1], m[2], m[3], m[4], listaCopa, esPlata, usarProyeccion, false)).join('')}
-                    </div>
-                    <div class="bracket-round">
-                      <div class="bracket-round-header">Semifinales (4)</div>
-                      ${crearPartidoPosteriorHTML('Semifinal 1', 'C1', 'Ganador Cuartos 1', 'C2', 'Ganador Cuartos 2', esPlata, false)}
-                      ${crearPartidoPosteriorHTML('Semifinal 2', 'C3', 'Ganador Cuartos 3', 'C4', 'Ganador Cuartos 4', esPlata, false)}
-                    </div>
-                    <div class="bracket-round">
-                      <div class="bracket-round-header">🏆 Final</div>
-                      ${crearPartidoPosteriorHTML(esPlata ? 'Final Copa de Plata' : 'Final Campeonato', 'SF1', 'Ganador Semifinal 1', 'SF2', 'Ganador Semifinal 2', esPlata, true)}
-                    </div>
-                  </div>
-                </div>
-              `;
-            }
-
-            if (cantidad === 4) {
-              return `
-                <div class="bracket-scroll">
-                  <div class="bracket-grid" style="min-width: 520px;">
-                    <div class="bracket-round">
-                      <div class="bracket-round-header">Semifinales (4)</div>
-                      ${crearPartidoRondaInicialHTML('Semifinal 1', 1, `1° ${tablaRef}`, 4, `4° ${tablaRef}`, listaCopa, esPlata, usarProyeccion, false)}
-                      ${crearPartidoRondaInicialHTML('Semifinal 2', 2, `2° ${tablaRef}`, 3, `3° ${tablaRef}`, listaCopa, esPlata, usarProyeccion, false)}
-                    </div>
-                    <div class="bracket-round">
-                      <div class="bracket-round-header">🏆 Final</div>
-                      ${crearPartidoPosteriorHTML('Final Copa de Plata', 'SF1', 'Ganador Semifinal 1', 'SF2', 'Ganador Semifinal 2', esPlata, true)}
-                    </div>
-                  </div>
-                </div>
-              `;
-            }
-            return '';
+          function avisoPJHTML(clasif) {
+            if (!clasif || !clasif.pjDesparejo) return '';
+            return `
+              <div class="pj-warning">
+                ⚠️ <span><strong>PJ desparejos:</strong> en esta categoría hay parejas con entre <strong>${clasif.pjMin}</strong> y <strong>${clasif.pjMax}</strong> partidos jugados. El orden (Pts → DS → DG → GF) asume la misma cantidad de PJ, que se iguala tras la fecha interzonal. Proyección provisoria.</span>
+              </div>
+            `;
           }
 
           function generarTablaGeneralHTML(cat, clasif) {
@@ -1019,6 +1594,8 @@
               const next = clasif.tablaCompleta[idx + 1];
               const isCutoff = next && next.copa !== p.copa;
               const dgStr = p.dg > 0 ? `+${p.dg}` : String(p.dg);
+              const dsStr = p.ds > 0 ? `+${p.ds}` : String(p.ds);
+              const pjClass = p.pj < clasif.pjMax ? ' class="pj-diff" title="Menos partidos jugados que el resto de la categoría"' : '';
 
               let badgeHTML = '<span class="status-badge fuera">—</span>';
               if (p.copa === 'ORO') {
@@ -1033,20 +1610,22 @@
                   <td class="col-left col-pareja">${esc(p.pareja)}</td>
                   <td class="col-zona">${esc(p.zona)} (${p.posZona}°)</td>
                   <td class="col-pts">${p.pts}</td>
-                  <td>${p.pj}</td>
-                  <td>${p.sf}</td>
-                  <td class="col-gf">${p.gf}</td>
+                  <td${pjClass}>${p.pj}</td>
+                  <td>${dsStr}</td>
                   <td>${dgStr}</td>
+                  <td class="col-gf">${p.gf}</td>
                   <td>${badgeHTML}</td>
                 </tr>
               `;
             }).join('');
 
             return `
+              ${avisoPJHTML(clasif)}
               <div class="general-header-bar">
                 <h3>Tabla General Proyectada — ${esc(cat.nombre)}</h3>
                 <div class="general-legend">
-                  <span><strong>Orden de cada copa:</strong> 1° GF · 2° SF · 3° Pts · 4° DG</span>
+                  <span><strong>Orden de cada copa:</strong> 1° Pts · 2° DS · 3° DG · 4° GF</span>
+                  <span>· 🏆 ${clasif.oro.length} Oro · 🥈 ${clasif.plata.length} Plata · 100% juega</span>
                 </div>
               </div>
               <div class="tabla-general-wrap">
@@ -1058,9 +1637,9 @@
                       <th>Zona (Pos.)</th>
                       <th>Pts</th>
                       <th>PJ</th>
-                      <th>SF</th>
-                      <th>GF</th>
+                      <th>DS</th>
                       <th>DG</th>
+                      <th>GF</th>
                       <th>Clasificación HOY</th>
                     </tr>
                   </thead>
@@ -1088,7 +1667,7 @@
             if (cargaFallida) {
               noticeEl.innerHTML = `
                 <div class="fetch-fallback-notice">
-                  ℹ️ <strong>Vista sin conexión local:</strong> No se pudo leer <code>cronograma.html</code> automáticamente (por ejemplo, al abrir el archivo con <code>file://</code>). Se muestran los cuadros oficiales con semillas <strong>"A definir"</strong>. Al visualizar el sitio desde servidor web, la proyección en vivo se activa automáticamente.
+                  ℹ️ <strong>Vista sin conexión local:</strong> No se pudo leer <code>cronograma.html</code> automáticamente (por ejemplo, al abrir el archivo con <code>file://</code>). Se muestran los cuadros oficiales con días, horarios y canchas asignadas. Al visualizar el sitio desde servidor web, la proyección en vivo se activa automáticamente.
                 </div>
               `;
               return;
@@ -1129,34 +1708,43 @@
             const clasif = calcularClasificacionCategoria(cat);
             const usarProyeccion = (modo === 'cruces-hoy') && Boolean(clasif);
 
+            const oroN = clasif ? clasif.oro.length : cat.oroCupo;
+            const plataN = clasif ? clasif.plata.length : cat.plataCupo;
+            const plataByes = plataN >= 2 ? tamanoCuadro(plataN) - plataN : 0;
+            const cuposTxt = `🏆 Oro: ${oroN} parejas (${nombreRondaInicial(oroN)}) · 🥈 Plata: ${plataN} parejas (${plataN >= 2 ? nombreRondaInicial(plataN) : '—'}${plataByes > 0 ? ` con ${plataByes} BYE` : ''}) · Total: ${oroN + plataN} parejas, todas juegan`;
+
             let html = `
               <div class="playoff-meta">
                 <strong>Estructura:</strong> ${esc(cat.zonas)}<br>
                 <strong>Copa de Oro:</strong> ${esc(cat.reglaOro)}<br>
-                <strong>${cat.plataRondas > 0 ? 'Copa de Plata:' : 'Cruce Adicional:'}</strong> ${esc(cat.reglaPlata)}
+                <strong>Copa de Plata:</strong> ${esc(cat.reglaPlata)}<br>
+                <strong>Cupos${clasif ? ' HOY' : ''}:</strong> ${esc(cuposTxt)}
               </div>
             `;
 
             if (modo === 'tabla-hoy' && !cargaFallida) {
               html += generarTablaGeneralHTML(cat, clasif);
             } else {
+              if (usarProyeccion) html += avisoPJHTML(clasif);
               const subOro = usarProyeccion ? `<small>⚡ Proyección en vivo (${clasif.oro.length} parejas)</small>` : '';
               html += `
                 <h3 class="playoff-cup-title">
                   <span>🏆 Copa de Oro — ${esc(cat.nombre)}</span>
                   ${subOro}
                 </h3>
-                ${generarCuadroHTML(cat.oroRondas, false, clasif ? clasif.oro : null, usarProyeccion)}
+                ${generarCuadroHTML(cat.id, oroN, false, clasif ? clasif.oro : null, usarProyeccion)}
               `;
 
-              if (cat.plataRondas > 0) {
-                const subPlata = usarProyeccion ? `<small>⚡ Proyección en vivo (${clasif.plata.length} parejas)</small>` : '';
+              if (plataN > 0) {
+                const subPlata = usarProyeccion
+                  ? `<small>⚡ Proyección en vivo (${clasif.plata.length} parejas${plataByes > 0 ? ` · ${plataByes} BYE` : ''})</small>`
+                  : (plataByes > 0 ? `<small>${plataN} parejas · ${plataByes} BYE</small>` : '');
                 html += `
                   <h3 class="playoff-cup-title plata">
                     <span>🥈 Copa de Plata — ${esc(cat.nombre)}</span>
                     ${subPlata}
                   </h3>
-                  ${generarCuadroHTML(cat.plataRondas, true, clasif ? clasif.plata : null, usarProyeccion)}
+                  ${generarCuadroHTML(cat.id, plataN, true, clasif ? clasif.plata : null, usarProyeccion)}
                 `;
               }
             }
@@ -1240,7 +1828,7 @@
                   <span class="hero-stat"><strong>${CATEGORIAS_CUADROS.length}</strong> categorías</span>
                   <span class="hero-stat"><strong>${totalZonas}</strong> zonas en juego</span>
                   <span class="hero-stat"><strong>${totalParejas}</strong> parejas computadas</span>
-                  <span class="hero-stat"><strong>13–14 y 18–19 Dic</strong> definición oficial</span>
+                  <span class="hero-stat"><strong>11–14 y 18–19 Dic</strong> definición oficial</span>
                 `;
               }
             } catch (err) {
