@@ -271,7 +271,7 @@
     </footer>
   </main>
 
-  <script src="data/historial.js?v=20261208"></script>
+  <script src="data/historial.js?v=20261209"></script>
   <script>
     (() => {
       'use strict';
@@ -483,7 +483,7 @@
         const uncompLabel = p.setsMarcador === 'Ganó' ? 'Sin parciales' : 'Pendiente';
         const wPtsLabel = !p.computado ? uncompLabel : (p.ganador.puntosLabel || `+${p.ganador.puntos} pts`);
         const lPtsLabel = !p.computado ? uncompLabel : (p.perdedor.puntosLabel || (p.perdedor.puntos === 0 ? '0 pts (WO)' : `+${p.perdedor.puntos} pts`));
-        const lPtsCls = !p.computado ? 'tbd' : (p.perdedor.puntosLabel ? 'win' : (p.perdedor.puntos === 0 ? 'zero' : 'lose'));
+        const lPtsCls = !p.computado ? 'tbd' : (p.perdedor.puntosLabel ? (p.perdedor.puntos > 0 ? 'win' : 'zero') : (p.perdedor.puntos === 0 ? 'zero' : 'lose'));
 
         const wSub = wMoved
           ? `<div class="team-sub moved">Tabla actual: ${esc(p.ganador.categoriaActual)} · ${esc(p.ganador.zonaActual)}</div>`
@@ -510,7 +510,7 @@
               <div class="team-box winner">
                 <div class="team-role">
                   <span>✓ Ganador</span>
-                  <span class="pts-pill ${p.computado ? 'win' : 'tbd'}">${wPtsLabel}</span>
+                  <span class="pts-pill ${!p.computado ? 'tbd' : (p.ganador.puntos === 0 && !p.ganador.enTabla ? 'zero' : 'win')}">${wPtsLabel}</span>
                 </div>
                 <div class="team-name">${esc(p.ganador.nombre)}</div>
                 ${wSub}
