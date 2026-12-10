@@ -1706,23 +1706,23 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Torrez / Villalba",
       "categoriaActual": "6ta Masculina",
       "zonaActual": "Zona C",
-      "puntos": 300,
+      "puntos": 200,
       "sets": 2,
-      "games": 12,
+      "games": 19,
       "enTabla": true
     },
     "perdedor": {
       "nombre": "Vergottini / Gomez",
       "categoriaActual": "6ta Masculina",
       "zonaActual": "Zona C",
-      "puntos": 40,
-      "sets": 0,
-      "games": 0,
+      "puntos": 100,
+      "sets": 1,
+      "games": 17,
       "enTabla": true
     },
-    "setsMarcador": "2-0",
-    "gamesMarcador": "12-0",
-    "parciales": "6-0 / 6-0",
+    "setsMarcador": "2-1",
+    "gamesMarcador": "19-17",
+    "parciales": "6-4 / 6-7 / 7-6",
     "etiqueta": null,
     "nota": "Partido confirmado en la jornada del lunes 09/11.",
     "computado": true,
@@ -4429,26 +4429,26 @@ window.HISTORIAL_PARTIDOS = [
       "nombre": "Vizcarra / Bernasconi",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona G",
-      "puntos": 0,
-      "sets": 0,
-      "games": 0,
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
       "enTabla": true
     },
     "perdedor": {
       "nombre": "Rodriguez / Medina",
       "categoriaActual": "7ma Masculina",
       "zonaActual": "Zona G",
-      "puntos": 0,
+      "puntos": 40,
       "sets": 0,
-      "games": 0,
+      "games": 8,
       "enTabla": true
     },
-    "setsMarcador": "Ganó",
-    "gamesMarcador": "Sin games",
-    "parciales": "Sin parciales informados",
-    "etiqueta": "Parciales a confirmar",
-    "nota": "Informado en Fecha 2 sin detalle de sets; omitido en tabla hasta contar con parciales.",
-    "computado": false,
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-8",
+    "parciales": "6-4 / 6-4",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
     "cronica": ""
   },
   {
@@ -9978,7 +9978,7 @@ window.HISTORIAL_PARTIDOS = [
       "8va Masculina"
     ],
     "ganador": {
-      "nombre": "Almada / Cervera",
+      "nombre": "Barraza / Barraza",
       "categoriaActual": "8va Masculina",
       "zonaActual": "Zona F",
       "puntos": 300,
@@ -9987,19 +9987,19 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Barraza / Barraza",
+      "nombre": "Almada / Cervera",
       "categoriaActual": "8va Masculina",
       "zonaActual": "Zona F",
-      "puntos": 40,
+      "puntos": 0,
       "sets": 0,
-      "games": 3,
+      "games": 0,
       "enTabla": true
     },
     "setsMarcador": "2-0",
-    "gamesMarcador": "12-3",
-    "parciales": "6-0 / 6-3",
-    "etiqueta": null,
-    "nota": "Anotado con posible reemplazo 'Cisneros' en planilla del lunes 30/11.",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Walkover corregido a favor de Barraza / Barraza (WO): +300 pts (2-0, 12-0) para Barraza / Barraza y 0 pts para Almada / Cervera (Almada / Cervera mantiene sus 5 PJ y 700 pts normalizados en tabla).",
     "computado": true,
     "cronica": ""
   },
@@ -15027,7 +15027,7 @@ window.HISTORIAL_PARTIDOS = [
       "enTabla": true
     },
     "perdedor": {
-      "nombre": "Almada / Cervera",
+      "nombre": "Montenegro T. / Elias",
       "categoriaActual": "8va Masculina",
       "zonaActual": "Zona F",
       "puntos": 100,
@@ -15845,6 +15845,1064 @@ window.HISTORIAL_PARTIDOS = [
     "parciales": "7-6 / 4-6 / 6-0",
     "etiqueta": "Cruce inter-zona",
     "nota": "Cruce interzonal entre Cura / Montiel (Zona C) y Argañaraz / Jimenez (Zona A).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-111",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona C",
+    "categoriasInvolucradas": [
+      "8va Masculina",
+      "7ma Masculina"
+    ],
+    "ganador": {
+      "nombre": "Arias / Rojas",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Ruiz / Rojas",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": false,
+      "puntosLabel": "0 pts (Ascenso)"
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO / Ascenso",
+    "nota": "Victoria por walkover reglamentario (WO) por ascenso de Ruiz / Rojas a 7ma Masculina (Zona F): +300 pts (2-0, 12-0) para Arias / Rojas; no computa en la tabla actual de Ruiz / Rojas.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-112",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "8va Masculina",
+      "Iniciados Masculino"
+    ],
+    "ganador": {
+      "nombre": "Rodas / Caballero",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Alderete / Reuter",
+      "categoriaActual": "Iniciados Masculino",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": false,
+      "puntosLabel": "0 pts (Descenso)"
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO / Descenso",
+    "nota": "Victoria por walkover reglamentario (WO) por descenso de Alderete / Reuter a Iniciados Masculino (Zona C): +300 pts (2-0, 12-0) para Rodas / Caballero; no computa en la tabla de Iniciados Masculino Zona C (Alderete / Reuter mantiene sus 6 PJ).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-113",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona F",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Cisneros / Robledo",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Barraza / Barraza",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 40,
+      "sets": 0,
+      "games": 4,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-4",
+    "parciales": "6-1 / 6-3",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-114",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona F",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Cisneros / Robledo",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Almada / Cervera",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Cisneros / Robledo y 0 pts para Almada / Cervera (Almada / Cervera mantiene sus 5 PJ y 700 pts normalizados en tabla).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-115",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "8va Masculina",
+    "zonaJugada": "Zona H",
+    "categoriasInvolucradas": [
+      "8va Masculina"
+    ],
+    "ganador": {
+      "nombre": "Karam / Escobar",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona H",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Vargas / Paez",
+      "categoriaActual": "8va Masculina",
+      "zonaActual": "Zona H",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Karam / Escobar y 0 pts para Vargas / Paez.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-116",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "7ma Masculina",
+    "zonaJugada": "Zona F",
+    "categoriasInvolucradas": [
+      "7ma Masculina"
+    ],
+    "ganador": {
+      "nombre": "Costas / Saavedra",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Roldan / Diaz",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona F",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Costas / Saavedra y 0 pts para Roldan / Diaz.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-117",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "7ma Masculina",
+    "zonaJugada": "Zona G",
+    "categoriasInvolucradas": [
+      "7ma Masculina"
+    ],
+    "ganador": {
+      "nombre": "Rodriguez / Medina",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona G",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Leguizamon / Bolañez",
+      "categoriaActual": "7ma Masculina",
+      "zonaActual": "Zona G",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Rodriguez / Medina y 0 pts para Leguizamon / Bolañez.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-118",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Acuña / Coria",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Serrano / Serrano",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 40,
+      "sets": 0,
+      "games": 4,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-4",
+    "parciales": "6-3 / 6-1",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-119",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Zona C",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Barrio / Ojeda",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Coronel / Jimenez",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Barrio / Ojeda y 0 pts para Coronel / Jimenez.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-120",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Zona C",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Torrez / Villalba",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Coronel / Jimenez",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Torrez / Villalba y 0 pts para Coronel / Jimenez.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-121",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "6ta Masculina",
+    "zonaJugada": "Zona D",
+    "categoriasInvolucradas": [
+      "6ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Lozano / Cia",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Rios / Guerrero",
+      "categoriaActual": "6ta Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Lozano / Cia y 0 pts para Rios / Guerrero.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-122",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Fernandez / Fernandez",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Hernandez / Ibañez",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Fernandez / Fernandez y 0 pts para Hernandez / Ibañez.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-123",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Romano / Coria",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Mussi / Garay",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Romano / Coria y 0 pts para Mussi / Garay.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-124",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Gassman / Arce",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Mussi / Garay",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Gassman / Arce y 0 pts para Mussi / Garay.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-125",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Greco / Scaglione",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Milet / Garnica",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Cruce interzonal (WO): +300 pts (2-0, 12-0) para Greco / Scaglione (Zona B) y 0 pts para Milet / Garnica (Zona D).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-126",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Lopez Saad / Arias",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Bravo / Zambolin",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona D",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Cruce interzonal (WO): +300 pts (2-0, 12-0) para Lopez Saad / Arias (Zona C) y 0 pts para Bravo / Zambolin (Zona D).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-127",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Ledesma / Delgado",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Gulota / Rojas",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Ledesma / Delgado y 0 pts para Gulota / Rojas.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-128",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "5ta Masculina",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "5ta Masculina"
+    ],
+    "ganador": {
+      "nombre": "Galvan / Carabajal",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Gulota / Rojas",
+      "categoriaActual": "5ta Masculina",
+      "zonaActual": "Zona E",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Galvan / Carabajal y 0 pts para Gulota / Rojas.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-129",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Suma 6 Masculina",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "Suma 6 Masculina"
+    ],
+    "ganador": {
+      "nombre": "Pereyra / Ruiz",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Montenegro / Cavallero",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Pereyra / Ruiz y 0 pts para Montenegro / Cavallero.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-130",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Suma 6 Masculina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "Suma 6 Masculina"
+    ],
+    "ganador": {
+      "nombre": "Quadreli / Castro",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 300,
+      "sets": 2,
+      "games": 13,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Ybañez / Auadt",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona B",
+      "puntos": 40,
+      "sets": 0,
+      "games": 7,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "13-7",
+    "parciales": "6-1 / 7-6",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-131",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Suma 6 Masculina",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "Suma 6 Masculina"
+    ],
+    "ganador": {
+      "nombre": "Gomez / Valdez",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona C",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Montenegro / Cavallero",
+      "categoriaActual": "Suma 6 Masculina",
+      "zonaActual": "Zona A",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Cruce interzonal (WO): +300 pts (2-0, 12-0) para Gomez / Valdez (Zona C) y 0 pts para Montenegro / Cavallero (Zona A).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-132",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Iniciadas Femenino",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "Iniciadas Femenino",
+      "8va Femenina"
+    ],
+    "ganador": {
+      "nombre": "Bustos / Filipi",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Abate / Trejo",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": false,
+      "puntosLabel": "0 pts (Ascenso)"
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO / Ascenso",
+    "nota": "Victoria por walkover reglamentario (WO) por reubicación de Abate / Trejo en 8va Femenina (Zona C): +300 pts (2-0, 12-0) únicamente para Bustos / Filipi en Iniciadas Femenino Zona A.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-133",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Iniciadas Femenino",
+    "zonaJugada": "Zona A",
+    "categoriasInvolucradas": [
+      "Iniciadas Femenino",
+      "8va Femenina"
+    ],
+    "ganador": {
+      "nombre": "Ganem / Moreno",
+      "categoriaActual": "Iniciadas Femenino",
+      "zonaActual": "Zona A",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Abate / Trejo",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona C",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": false,
+      "puntosLabel": "0 pts (Ascenso)"
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO / Ascenso",
+    "nota": "Victoria por walkover reglamentario (WO) por reubicación de Abate / Trejo en 8va Femenina (Zona C): +300 pts (2-0, 12-0) únicamente para Ganem / Moreno en Iniciadas Femenino Zona A.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-134",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "8va Femenina",
+    "zonaJugada": "Zona E",
+    "categoriasInvolucradas": [
+      "8va Femenina"
+    ],
+    "ganador": {
+      "nombre": "Auatt / Gerez",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona E",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Torres / Olivera",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona E",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Auatt / Gerez y 0 pts para Torres / Olivera.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-135",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "8va Femenina",
+    "zonaJugada": "Zona F",
+    "categoriasInvolucradas": [
+      "8va Femenina"
+    ],
+    "ganador": {
+      "nombre": "Lludgar / Dardatt",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona F",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Cresimbeni / Orellano",
+      "categoriaActual": "8va Femenina",
+      "zonaActual": "Zona F",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Lludgar / Dardatt y 0 pts para Cresimbeni / Orellano.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-136",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "7ma Femenina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "7ma Femenina"
+    ],
+    "ganador": {
+      "nombre": "Galeano / Cianferoni",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona B",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Castillo / Aguila",
+      "categoriaActual": "7ma Femenina",
+      "zonaActual": "Zona B",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Galeano / Cianferoni y 0 pts para Castillo / Aguila.",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-137",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Suma 11 Femenina",
+    "zonaJugada": "Zona B",
+    "categoriasInvolucradas": [
+      "Suma 11 Femenina"
+    ],
+    "ganador": {
+      "nombre": "Cejas / Cisneros",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona B",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Roldan / Vivas",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona B",
+      "puntos": 40,
+      "sets": 0,
+      "games": 4,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-4",
+    "parciales": "6-3 / 6-1",
+    "etiqueta": null,
+    "nota": "",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-138",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Suma 11 Femenina",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "Suma 11 Femenina"
+    ],
+    "ganador": {
+      "nombre": "Cejas / Cisneros",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona B",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Kusmus / Aguero",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona D",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Cruce interzonal (WO): +300 pts (2-0, 12-0) para Cejas / Cisneros (Zona B) y 0 pts para Kusmus / Aguero (Zona D).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-139",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Suma 11 Femenina",
+    "zonaJugada": "Inter-zona",
+    "categoriasInvolucradas": [
+      "Suma 11 Femenina"
+    ],
+    "ganador": {
+      "nombre": "Roldan / Gonzales",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona C",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Alegre / Marturet",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona A",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Cruce interzonal (WO): +300 pts (2-0, 12-0) para Roldan / Gonzales (Zona C) y 0 pts para Alegre / Marturet (Zona A).",
+    "computado": true,
+    "cronica": ""
+  },
+  {
+    "id": "F5-140",
+    "fecha": 5,
+    "fechaLabel": "4 al 8 de Diciembre",
+    "categoriaJugada": "Suma 11 Femenina",
+    "zonaJugada": "Zona D",
+    "categoriasInvolucradas": [
+      "Suma 11 Femenina"
+    ],
+    "ganador": {
+      "nombre": "Mansilla / Lorenzo",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona D",
+      "puntos": 300,
+      "sets": 2,
+      "games": 12,
+      "enTabla": true
+    },
+    "perdedor": {
+      "nombre": "Kusmus / Aguero",
+      "categoriaActual": "Suma 11 Femenina",
+      "zonaActual": "Zona D",
+      "puntos": 0,
+      "sets": 0,
+      "games": 0,
+      "enTabla": true
+    },
+    "setsMarcador": "2-0",
+    "gamesMarcador": "12-0",
+    "parciales": "6-0 / 6-0",
+    "etiqueta": "WO",
+    "nota": "Victoria por no presentación (WO): +300 pts (2-0, 12-0) para Mansilla / Lorenzo y 0 pts para Kusmus / Aguero.",
     "computado": true,
     "cronica": ""
   }
